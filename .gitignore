@@ -1,0 +1,27 @@
+# Only the five approved public profiles and the build settings template.
+*.toml
+!config/custom-loot-filter.toml
+!examples/premade-filters/01 Balanced Highlights.toml
+!examples/premade-filters/02 Leveling Companion.toml
+!examples/premade-filters/03 Runeword Workshop.toml
+!examples/premade-filters/04 Grail Collector.toml
+!examples/premade-filters/05 Quiet Endgame.toml
+*.lua
+*.exe
+*.dll
+*.obj
+*.res
+*.pdb
+*.lib
+*.pyc
+*.spec
+*.zip
+__pycache__/
+build*/
+private*/
+*.pending
+*.audit.json
+*-conversion-report.txt
+
+# Explicit companion tool artifact shipped with its source.
+!tools/loot-filter-converter/LootFilterConverter.exe

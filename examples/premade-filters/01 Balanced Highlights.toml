@@ -1,0 +1,55 @@
+# Premade filter by MadMike. MIT. Edit a copy to customize it.
+[custom-loot-filter]
+description = "General play. Highlights useful categories without hiding anything; chat for unique/set items and Vex–Zod runes."
+
+[[custom-loot-filter.rules]]
+comment = "{pink}Vex through Zod"
+codes = ["r26", "r27", "r28", "r29", "r30", "r31", "r32", "r33"]
+border = "purple"
+notify = "{pink}Rune: {item}{default} [Keep]"
+
+[[custom-loot-filter.rules]]
+comment = "{gold}Unique items"
+qualities = ["unique"]
+border = "gold"
+notify = "Unique: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Set items"
+qualities = ["set"]
+border = "green"
+notify = "Set: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{orange}All other runes"
+itype = ["rune"]
+border = "orange"
+
+[[custom-loot-filter.rules]]
+comment = "{yellow}Rare and crafted items"
+qualities = ["rare", "crafted"]
+border = "yellow"
+
+[[custom-loot-filter.rules]]
+comment = "{blue}Magic jewelry, charms and jewels"
+itype = ["ring", "amul", "char", "jewl"]
+qualities = ["magic"]
+border = "blue"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Gems"
+itype = ["gem"]
+border = "green"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Socketed bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+sockets = [1, 2, 3, 4, 5, 6]
+runeword = false
+border = "white"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Quest items"
+itype = ["ques"]
+border = "white"

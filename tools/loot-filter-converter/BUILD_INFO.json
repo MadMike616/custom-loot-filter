@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "author": "MadMike",
+  "python": "3.13 x64",
+  "pyinstaller": "6.19.0",
+  "executable_sha256": "ff5575845c0ec6af905466987c3ab0f18e33fb1f16d41da3472b9cd78209df4f",
+  "application_sources": {
+    "src/converter.py": "bd81fa727c45a09932bbc75b30055291222ae62def0d28a77ce9328b9496c8cf",
+    "src/engine.py": "c686212f9e328d756ca521f0a29af1c9ce0edabe5d49c52b1b54f9a5fd9a503f",
+    "src/literal_lua.py": "b0fe9f1a58293f520cfcf5500675163f363be16b3d67c71dd17dd81e501dd4a4",
+    "src/main.py": "fc9f27c124aa613e02934883161229de11171615663f41b19cd63760293abcf2"
+  }
+}

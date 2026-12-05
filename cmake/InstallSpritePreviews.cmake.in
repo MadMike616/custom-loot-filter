@@ -1,0 +1,11 @@
+find_program(CLF_PREVIEW_PYTHON NAMES python python3 REQUIRED)
+execute_process(
+    COMMAND "${CLF_PREVIEW_PYTHON}" "@CMAKE_CURRENT_SOURCE_DIR@/tools/export_sprite_previews.py"
+        --output "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/d2rloader/custom-sprites/custom-loot-filter"
+    RESULT_VARIABLE CLF_PREVIEW_RESULT
+    OUTPUT_VARIABLE CLF_PREVIEW_OUTPUT
+    ERROR_VARIABLE CLF_PREVIEW_ERROR)
+if(NOT CLF_PREVIEW_RESULT EQUAL 0)
+    message(FATAL_ERROR "Sprite preview export failed. Packaging requires Python 3 and Pillow. ${CLF_PREVIEW_ERROR}")
+endif()
+message(STATUS "Custom Loot Filter sprite previews: ${CLF_PREVIEW_OUTPUT}")

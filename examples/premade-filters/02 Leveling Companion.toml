@@ -1,0 +1,65 @@
+# Premade filter by MadMike. MIT. Edit a copy to customize it.
+[custom-loot-filter]
+description = "Broad highlights for a new character. All runes send chat; gems, potions, class gear and socketed bases are easy to spot. Hides nothing."
+
+[[custom-loot-filter.rules]]
+comment = "{gold}Unique items"
+qualities = ["unique"]
+border = "gold"
+notify = "Unique: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Set items"
+qualities = ["set"]
+border = "green"
+notify = "Set: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{orange}Every rune"
+itype = ["rune"]
+border = "orange"
+notify = "Rune: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{yellow}Rare and crafted upgrades"
+qualities = ["rare", "crafted"]
+border = "yellow"
+
+[[custom-loot-filter.rules]]
+comment = "{blue}Magic class equipment and jewelry"
+itype = ["clas", "ring", "amul", "char", "jewl"]
+qualities = ["magic"]
+border = "blue"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Every gem grade"
+itype = ["gem"]
+border = "green"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Socketed bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+sockets = [2, 3, 4]
+runeword = false
+border = "white"
+
+[[custom-loot-filter.rules]]
+comment = "{purple}Rejuvenation potions"
+itype = ["rpot"]
+border = "purple"
+
+[[custom-loot-filter.rules]]
+comment = "{red}Healing potions"
+itype = ["hpot"]
+border = "red"
+
+[[custom-loot-filter.rules]]
+comment = "{blue}Mana potions"
+itype = ["mpot"]
+border = "blue"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Quest items"
+itype = ["ques"]
+border = "white"

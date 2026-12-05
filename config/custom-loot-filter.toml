@@ -1,0 +1,9 @@
+# See FILTER_SETUP.md. Rules are in the Loot Filters folder.
+[custom-loot-filter]
+active_filter = "Default.toml"
+sound_volume = 100
+reveal_modifier = "shift"
+filter_migration_complete = true
+
+[iht]
+exclude = false

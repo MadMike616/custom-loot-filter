@@ -1,0 +1,2677 @@
+[
+  {
+    "unique_the_gnasher": {
+      "asset": "items/weapon/axe/the_gnasher"
+    }
+  },
+  {
+    "unique_deathspade": {
+      "asset": "items/weapon/axe/deathspade"
+    }
+  },
+  {
+    "unique_bladebone": {
+      "asset": "items/weapon/axe/double_axe"
+    }
+  },
+  {
+    "unique_mindrend": {
+      "asset": "items/weapon/axe/mindrend"
+    }
+  },
+  {
+    "unique_rakescar": {
+      "asset": "items/weapon/axe/war_axe"
+    }
+  },
+  {
+    "unique_fechmars_axe": {
+      "asset": "items/weapon/axe/large_axe"
+    }
+  },
+  {
+    "unique_goreshovel": {
+      "asset": "items/weapon/axe/broad_axe"
+    }
+  },
+  {
+    "unique_the_chieftan": {
+      "asset": "items/weapon/axe/the_chieftan"
+    }
+  },
+  {
+    "unique_brainhew": {
+      "asset": "items/weapon/axe/brainhew"
+    }
+  },
+  {
+    "unique_the_humongous": {
+      "asset": "items/weapon/axe/giant_axe"
+    }
+  },
+  {
+    "unique_iros_torch": {
+      "asset": "items/weapon/wand/iros_torch"
+    }
+  },
+  {
+    "unique_maelstromwrath": {
+      "asset": "items/weapon/wand/yew_wand"
+    }
+  },
+  {
+    "unique_gravenspine": {
+      "asset": "items/weapon/wand/gravenspine"
+    }
+  },
+  {
+    "unique_umes_lament": {
+      "asset": "items/weapon/wand/grim_wand"
+    }
+  },
+  {
+    "unique_felloak": {
+      "asset": "items/weapon/club/felloak"
+    }
+  },
+  {
+    "unique_knell_striker": {
+      "asset": "items/weapon/scepter/scepter"
+    }
+  },
+  {
+    "unique_rusthandle": {
+      "asset": "items/weapon/scepter/grand_scepter"
+    }
+  },
+  {
+    "unique_stormeye": {
+      "asset": "items/weapon/scepter/war_scepter"
+    }
+  },
+  {
+    "unique_stoutnail": {
+      "asset": "items/weapon/club/stoutnail"
+    }
+  },
+  {
+    "unique_crushflange": {
+      "asset": "items/weapon/mace/mace"
+    }
+  },
+  {
+    "unique_bloodrise": {
+      "asset": "items/weapon/mace/bloodrise"
+    }
+  },
+  {
+    "unique_the_generals_tan_do_li_ga": {
+      "asset": "items/weapon/mace/flail"
+    }
+  },
+  {
+    "unique_ironstone": {
+      "asset": "items/weapon/hammer/war_hammer"
+    }
+  },
+  {
+    "unique_bonesob": {
+      "asset": "items/weapon/hammer/bonesob"
+    }
+  },
+  {
+    "unique_steeldriver": {
+      "asset": "items/weapon/hammer/great_maul"
+    }
+  },
+  {
+    "unique_rixots_keen": {
+      "asset": "items/weapon/sword/short_sword"
+    }
+  },
+  {
+    "unique_blood_crescent": {
+      "asset": "items/weapon/sword/blood_crescent"
+    }
+  },
+  {
+    "unique_krintizs_skewer": {
+      "asset": "items/weapon/sword/krintizs_skewer"
+    }
+  },
+  {
+    "unique_gleamscythe": {
+      "asset": "items/weapon/sword/gleamscythe"
+    }
+  },
+  {
+    "unique_azurewrath": {
+      "asset": "items/weapon/sword/crystal_sword"
+    }
+  },
+  {
+    "unique_griswolds_edge": {
+      "asset": "items/weapon/sword/griswolds_edge"
+    }
+  },
+  {
+    "unique_hellplague": {
+      "asset": "items/weapon/sword/hellplague"
+    }
+  },
+  {
+    "unique_culwens_point": {
+      "asset": "items/weapon/sword/war_sword"
+    }
+  },
+  {
+    "unique_shadowfang": {
+      "asset": "items/weapon/sword/shadowfang"
+    }
+  },
+  {
+    "unique_soulflay": {
+      "asset": "items/weapon/sword/claymore"
+    }
+  },
+  {
+    "unique_kinemils_awl": {
+      "asset": "items/weapon/sword/kinemils_awl"
+    }
+  },
+  {
+    "unique_blacktongue": {
+      "asset": "items/weapon/sword/blacktongue"
+    }
+  },
+  {
+    "unique_ripsaw": {
+      "asset": "items/weapon/sword/flamberge"
+    }
+  },
+  {
+    "unique_the_patriarch": {
+      "asset": "items/weapon/sword/the_patriarch"
+    }
+  },
+  {
+    "unique_gull": {
+      "asset": "items/weapon/knife/dagger"
+    }
+  },
+  {
+    "unique_the_diggler": {
+      "asset": "items/weapon/knife/dirk"
+    }
+  },
+  {
+    "unique_the_jade_tan_do": {
+      "asset": "items/weapon/knife/the_jade_tan_do"
+    }
+  },
+  {
+    "unique_irices_shard": {
+      "asset": "items/weapon/knife/blade"
+    }
+  },
+  {
+    "unique_the_dragon_chang": {
+      "asset": "items/weapon/spear/spear"
+    }
+  },
+  {
+    "unique_razortine": {
+      "asset": "items/weapon/spear/razortine"
+    }
+  },
+  {
+    "unique_bloodthief": {
+      "asset": "items/weapon/spear/brandistock"
+    }
+  },
+  {
+    "unique_lance_of_yaggai": {
+      "asset": "items/weapon/spear/spetum"
+    }
+  },
+  {
+    "unique_the_tannr_gorerod": {
+      "asset": "items/weapon/spear/pike"
+    }
+  },
+  {
+    "unique_dimoaks_hew": {
+      "asset": "items/weapon/polearm/bardiche"
+    }
+  },
+  {
+    "unique_steelgoad": {
+      "asset": "items/weapon/polearm/voulge"
+    }
+  },
+  {
+    "unique_soul_harvest": {
+      "asset": "items/weapon/polearm/soul_harvest"
+    }
+  },
+  {
+    "unique_the_battlebranch": {
+      "asset": "items/weapon/polearm/poleaxe"
+    }
+  },
+  {
+    "unique_woestave": {
+      "asset": "items/weapon/polearm/halberd"
+    }
+  },
+  {
+    "unique_the_grim_reaper": {
+      "asset": "items/weapon/polearm/war_scythe"
+    }
+  },
+  {
+    "unique_bane_ash": {
+      "asset": "items/weapon/staff/short_staff"
+    }
+  },
+  {
+    "unique_serpent_lord": {
+      "asset": "items/weapon/staff/long_staff"
+    }
+  },
+  {
+    "unique_lazarus_spire": {
+      "asset": "items/weapon/staff/lazarus_spire"
+    }
+  },
+  {
+    "unique_the_salamander": {
+      "asset": "items/weapon/staff/battle_staff"
+    }
+  },
+  {
+    "unique_the_iron_jang_bong": {
+      "asset": "items/weapon/staff/war_staff"
+    }
+  },
+  {
+    "unique_pluckeye": {
+      "asset": "items/weapon/bow/short_bow"
+    }
+  },
+  {
+    "unique_witherstring": {
+      "asset": "items/weapon/bow/hunters_bow"
+    }
+  },
+  {
+    "unique_rimeraven": {
+      "asset": "items/weapon/bow/long_bow"
+    }
+  },
+  {
+    "unique_piercerib": {
+      "asset": "items/weapon/bow/piercerib"
+    }
+  },
+  {
+    "unique_pullspite": {
+      "asset": "items/weapon/bow/pullspite"
+    }
+  },
+  {
+    "unique_wizendraw": {
+      "asset": "items/weapon/bow/long_battle_bow"
+    }
+  },
+  {
+    "unique_hellclap": {
+      "asset": "items/weapon/bow/hellclap"
+    }
+  },
+  {
+    "unique_blastbark": {
+      "asset": "items/weapon/bow/long_war_bow"
+    }
+  },
+  {
+    "unique_leadcrow": {
+      "asset": "items/weapon/bow/leadcrow"
+    }
+  },
+  {
+    "unique_ichorsting": {
+      "asset": "items/weapon/bow/ichorsting"
+    }
+  },
+  {
+    "unique_hellcast": {
+      "asset": "items/weapon/bow/hellcast"
+    }
+  },
+  {
+    "unique_doomspittle": {
+      "asset": "items/weapon/bow/doomspittle"
+    }
+  },
+  {
+    "unique_war_bonnet": {
+      "asset": "items/armor/helmet/war_bonnet"
+    }
+  },
+  {
+    "unique_tarnhelm": {
+      "asset": "items/armor/helmet/skull_cap"
+    }
+  },
+  {
+    "unique_coif_of_glory": {
+      "asset": "items/armor/helmet/coif_of_glory"
+    }
+  },
+  {
+    "unique_duskdeep": {
+      "asset": "items/armor/helmet/duskdeep"
+    }
+  },
+  {
+    "unique_wormskull": {
+      "asset": "items/armor/helmet/wormskull"
+    }
+  },
+  {
+    "unique_howltusk": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "unique_undead_crown": {
+      "asset": "items/armor/helmet/crown"
+    }
+  },
+  {
+    "unique_the_face_of_horror": {
+      "asset": "items/armor/helmet/mask"
+    }
+  },
+  {
+    "unique_greyform": {
+      "asset": "items/armor/armor/quilted_armor"
+    }
+  },
+  {
+    "unique_blinkbats_form": {
+      "asset": "items/armor/armor/leather_armor"
+    }
+  },
+  {
+    "unique_the_centurion": {
+      "asset": "items/armor/armor/hard_leather_armor"
+    }
+  },
+  {
+    "unique_twitchthroe": {
+      "asset": "items/armor/armor/studded_leather"
+    }
+  },
+  {
+    "unique_darkglow": {
+      "asset": "items/armor/armor/ring_mail"
+    }
+  },
+  {
+    "unique_hawkmail": {
+      "asset": "items/armor/armor/scale_mail"
+    }
+  },
+  {
+    "unique_sparking_mail": {
+      "asset": "items/armor/armor/chain_mail"
+    }
+  },
+  {
+    "unique_venomsward": {
+      "asset": "items/armor/armor/breast_plate"
+    }
+  },
+  {
+    "unique_iceblink": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "unique_boneflesh": {
+      "asset": "items/armor/armor/plate_mail"
+    }
+  },
+  {
+    "unique_rockfleece": {
+      "asset": "items/armor/armor/field_plate"
+    }
+  },
+  {
+    "unique_rattlecage": {
+      "asset": "items/armor/armor/gothic_plate"
+    }
+  },
+  {
+    "unique_goldskin": {
+      "asset": "items/armor/armor/goldskin"
+    }
+  },
+  {
+    "unique_victors_silk": {
+      "asset": "items/armor/armor/victors_silk"
+    }
+  },
+  {
+    "unique_heavenly_garb": {
+      "asset": "items/armor/armor/light_plate"
+    }
+  },
+  {
+    "unique_pelta_lunata": {
+      "asset": "items/armor/shield/pelta_lunata"
+    }
+  },
+  {
+    "unique_umbral_disk": {
+      "asset": "items/armor/shield/umbral_disk"
+    }
+  },
+  {
+    "unique_stormguild": {
+      "asset": "items/armor/shield/stormguild"
+    }
+  },
+  {
+    "unique_wall_of_the_eyeless": {
+      "asset": "items/armor/shield/wall_of_the_eyeless"
+    }
+  },
+  {
+    "unique_swordback_hold": {
+      "asset": "items/armor/shield/swordback_hold"
+    }
+  },
+  {
+    "unique_steelclash": {
+      "asset": "items/armor/shield/steelclash"
+    }
+  },
+  {
+    "unique_bverrit_keep": {
+      "asset": "items/armor/shield/bverrit_keep"
+    }
+  },
+  {
+    "unique_the_ward": {
+      "asset": "items/armor/shield/the_ward"
+    }
+  },
+  {
+    "unique_the_hand_of_broc": {
+      "asset": "items/armor/glove/gloves_l"
+    }
+  },
+  {
+    "unique_bloodfist": {
+      "asset": "items/armor/glove/heavy_gloves"
+    }
+  },
+  {
+    "unique_chance_guards": {
+      "asset": "items/armor/glove/bracers_m"
+    }
+  },
+  {
+    "unique_magefist": {
+      "asset": "items/armor/glove/light_gauntlets"
+    }
+  },
+  {
+    "unique_frostburn": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "unique_hotspur": {
+      "asset": "items/armor/boot/leather_boots"
+    }
+  },
+  {
+    "unique_gorefoot": {
+      "asset": "items/armor/boot/heavy_boots"
+    }
+  },
+  {
+    "unique_treads_of_cthon": {
+      "asset": "items/armor/boot/chain_boots"
+    }
+  },
+  {
+    "unique_goblin_toe": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "unique_tearhaunch": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "unique_lenyms_cord": {
+      "asset": "items/armor/belt/sash_l"
+    }
+  },
+  {
+    "unique_snakecord": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "unique_nightsmoke": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "unique_goldwrap": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "unique_bladebuckle": {
+      "asset": "items/armor/belt/girdle_h"
+    }
+  },
+  {
+    "unique_nokozan_relic": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_the_eye_of_etlich": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_the_mahim_oak_curio": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_nagelring": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_manald_heal": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_the_stone_of_jordan": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_amulet_of_the_viper": {
+      "asset": "items/misc/amulet/viper_amulet"
+    }
+  },
+  {
+    "unique_staff_of_kings": {
+      "asset": "items/weapon/staff/staff_of_the_kings"
+    }
+  },
+  {
+    "unique_horadric_staff": {
+      "asset": "items/weapon/staff/horadric_staff"
+    }
+  },
+  {
+    "unique_hell_forge_hammer": {
+      "asset": "items/weapon/hammer/hellforge_hammer"
+    }
+  },
+  {
+    "unique_coldkill": {
+      "asset": "items/weapon/axe/the_gnasher"
+    }
+  },
+  {
+    "unique_butchers_pupil": {
+      "asset": "items/weapon/axe/deathspade"
+    }
+  },
+  {
+    "unique_islestrike": {
+      "asset": "items/weapon/axe/double_axe"
+    }
+  },
+  {
+    "unique_pompes_wrath": {
+      "asset": "items/weapon/axe/mindrend"
+    }
+  },
+  {
+    "unique_guardian_naga": {
+      "asset": "items/weapon/axe/war_axe"
+    }
+  },
+  {
+    "unique_warlords_trust": {
+      "asset": "items/weapon/axe/large_axe"
+    }
+  },
+  {
+    "unique_spellsteel": {
+      "asset": "items/weapon/axe/broad_axe"
+    }
+  },
+  {
+    "unique_stormrider": {
+      "asset": "items/weapon/axe/stormrider"
+    }
+  },
+  {
+    "unique_boneslayer_blade": {
+      "asset": "items/weapon/axe/brainhew"
+    }
+  },
+  {
+    "unique_the_minataur": {
+      "asset": "items/weapon/axe/the_minataur"
+    }
+  },
+  {
+    "unique_suicide_branch": {
+      "asset": "items/weapon/wand/wand"
+    }
+  },
+  {
+    "unique_carin_shard": {
+      "asset": "items/weapon/wand/yew_wand"
+    }
+  },
+  {
+    "unique_arm_of_king_leoric": {
+      "asset": "items/weapon/wand/gravenspine"
+    }
+  },
+  {
+    "unique_blackhand_key": {
+      "asset": "items/weapon/wand/blackhand_key"
+    }
+  },
+  {
+    "unique_dark_clan_crusher": {
+      "asset": "items/weapon/club/felloak"
+    }
+  },
+  {
+    "unique_zakarums_hand": {
+      "asset": "items/weapon/scepter/scepter"
+    }
+  },
+  {
+    "unique_the_fetid_sprinkler": {
+      "asset": "items/weapon/scepter/grand_scepter"
+    }
+  },
+  {
+    "unique_hand_of_blessed_light": {
+      "asset": "items/weapon/scepter/war_scepter"
+    }
+  },
+  {
+    "unique_fleshrender": {
+      "asset": "items/weapon/club/stoutnail"
+    }
+  },
+  {
+    "unique_sureshrill_frost": {
+      "asset": "items/weapon/mace/mace"
+    }
+  },
+  {
+    "unique_moonfall": {
+      "asset": "items/weapon/mace/bloodrise"
+    }
+  },
+  {
+    "unique_baezils_vortex": {
+      "asset": "items/weapon/mace/flail"
+    }
+  },
+  {
+    "unique_earthshaker": {
+      "asset": "items/weapon/hammer/war_hammer"
+    }
+  },
+  {
+    "unique_bloodtree_stump": {
+      "asset": "items/weapon/hammer/maul"
+    }
+  },
+  {
+    "unique_the_gavel_of_pain": {
+      "asset": "items/weapon/hammer/the_gavel_of_pain"
+    }
+  },
+  {
+    "unique_bloodletter": {
+      "asset": "items/weapon/sword/short_sword"
+    }
+  },
+  {
+    "unique_coldsteel_eye": {
+      "asset": "items/weapon/sword/blood_crescent"
+    }
+  },
+  {
+    "unique_hexfire": {
+      "asset": "items/weapon/sword/hexfire"
+    }
+  },
+  {
+    "unique_blade_of_ali_baba": {
+      "asset": "items/weapon/sword/falchion"
+    }
+  },
+  {
+    "unique_ginthers_rift": {
+      "asset": "items/weapon/sword/ginthers_rift"
+    }
+  },
+  {
+    "unique_headstriker": {
+      "asset": "items/weapon/sword/broad_sword"
+    }
+  },
+  {
+    "unique_plague_bearer": {
+      "asset": "items/weapon/sword/plague_bearer"
+    }
+  },
+  {
+    "unique_the_atlantian": {
+      "asset": "items/weapon/sword/war_sword"
+    }
+  },
+  {
+    "unique_crainte_vomir": {
+      "asset": "items/weapon/sword/shadowfang"
+    }
+  },
+  {
+    "unique_bing_sz_wang": {
+      "asset": "items/weapon/sword/claymore"
+    }
+  },
+  {
+    "unique_the_vile_husk": {
+      "asset": "items/weapon/sword/kinemils_awl"
+    }
+  },
+  {
+    "unique_cloudcrack": {
+      "asset": "items/weapon/sword/blacktongue"
+    }
+  },
+  {
+    "unique_todesfaelle_flamme": {
+      "asset": "items/weapon/sword/todesfaelle_flamme"
+    }
+  },
+  {
+    "unique_swordguard": {
+      "asset": "items/weapon/sword/the_patriarch"
+    }
+  },
+  {
+    "unique_spineripper": {
+      "asset": "items/weapon/knife/dagger"
+    }
+  },
+  {
+    "unique_heart_carver": {
+      "asset": "items/weapon/knife/dirk"
+    }
+  },
+  {
+    "unique_blackbogs_sharp": {
+      "asset": "items/weapon/knife/the_jade_tan_do"
+    }
+  },
+  {
+    "unique_stormspike": {
+      "asset": "items/weapon/knife/stormspike"
+    }
+  },
+  {
+    "unique_the_impaler": {
+      "asset": "items/weapon/spear/spear"
+    }
+  },
+  {
+    "unique_kelpie_snare": {
+      "asset": "items/weapon/spear/razortine"
+    }
+  },
+  {
+    "unique_soulfeast_tine": {
+      "asset": "items/weapon/spear/soulfeast_tine"
+    }
+  },
+  {
+    "unique_hone_sundan": {
+      "asset": "items/weapon/spear/spetum"
+    }
+  },
+  {
+    "unique_spire_of_honor": {
+      "asset": "items/weapon/spear/pike"
+    }
+  },
+  {
+    "unique_the_meat_scraper": {
+      "asset": "items/weapon/polearm/bardiche"
+    }
+  },
+  {
+    "unique_blackleach_blade": {
+      "asset": "items/weapon/polearm/voulge"
+    }
+  },
+  {
+    "unique_athenas_wrath": {
+      "asset": "items/weapon/polearm/athenas_wrath"
+    }
+  },
+  {
+    "unique_pierre_tombale_couant": {
+      "asset": "items/weapon/polearm/poleaxe"
+    }
+  },
+  {
+    "unique_husoldal_evo": {
+      "asset": "items/weapon/polearm/halberd"
+    }
+  },
+  {
+    "unique_grims_burning_dead": {
+      "asset": "items/weapon/polearm/war_scythe"
+    }
+  },
+  {
+    "unique_razorswitch": {
+      "asset": "items/weapon/staff/short_staff"
+    }
+  },
+  {
+    "unique_ribcracker": {
+      "asset": "items/weapon/staff/long_staff"
+    }
+  },
+  {
+    "unique_chromatic_ire": {
+      "asset": "items/weapon/staff/lazarus_spire"
+    }
+  },
+  {
+    "unique_warpspear": {
+      "asset": "items/weapon/staff/battle_staff"
+    }
+  },
+  {
+    "unique_skullcollector": {
+      "asset": "items/weapon/staff/skullcollector"
+    }
+  },
+  {
+    "unique_skystrike": {
+      "asset": "items/weapon/bow/short_bow"
+    }
+  },
+  {
+    "unique_riphook": {
+      "asset": "items/weapon/bow/hunters_bow"
+    }
+  },
+  {
+    "unique_kuko_shakaku": {
+      "asset": "items/weapon/bow/kuko_shakaku"
+    }
+  },
+  {
+    "unique_endlesshail": {
+      "asset": "items/weapon/bow/piercerib"
+    }
+  },
+  {
+    "unique_whichwild_string": {
+      "asset": "items/weapon/bow/whichwild_string"
+    }
+  },
+  {
+    "unique_cliffkiller": {
+      "asset": "items/weapon/bow/long_battle_bow"
+    }
+  },
+  {
+    "unique_magewrath": {
+      "asset": "items/weapon/bow/hellclap"
+    }
+  },
+  {
+    "unique_godstrike_arch": {
+      "asset": "items/weapon/bow/long_war_bow"
+    }
+  },
+  {
+    "unique_langer_briser": {
+      "asset": "items/weapon/bow/langer_briser"
+    }
+  },
+  {
+    "unique_pus_spiter": {
+      "asset": "items/weapon/bow/pus_spiter"
+    }
+  },
+  {
+    "unique_buriza_do_kyanon": {
+      "asset": "items/weapon/bow/hellcast"
+    }
+  },
+  {
+    "unique_demon_machine": {
+      "asset": "items/weapon/bow/doomspittle"
+    }
+  },
+  {
+    "unique_peasent_crown": {
+      "asset": "items/armor/helmet/cap_hat"
+    }
+  },
+  {
+    "unique_rockstopper": {
+      "asset": "items/armor/helmet/rockstopper"
+    }
+  },
+  {
+    "unique_stealskull": {
+      "asset": "items/armor/helmet/coif_of_glory"
+    }
+  },
+  {
+    "unique_darksight_helm": {
+      "asset": "items/armor/helmet/duskdeep"
+    }
+  },
+  {
+    "unique_valkiry_wing": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "unique_crown_of_thieves": {
+      "asset": "items/armor/helmet/crown_of_thieves"
+    }
+  },
+  {
+    "unique_blackhorns_face": {
+      "asset": "items/armor/helmet/mask"
+    }
+  },
+  {
+    "unique_vampiregaze": {
+      "asset": "items/armor/helmet/wormskull"
+    }
+  },
+  {
+    "unique_the_spirit_shroud": {
+      "asset": "items/armor/armor/quilted_armor"
+    }
+  },
+  {
+    "unique_skin_of_the_vipermagi": {
+      "asset": "items/armor/armor/leather_armor"
+    }
+  },
+  {
+    "unique_skin_of_the_flayerd_one": {
+      "asset": "items/armor/armor/hard_leather_armor"
+    }
+  },
+  {
+    "unique_ironpelt": {
+      "asset": "items/armor/armor/ironpelt"
+    }
+  },
+  {
+    "unique_spiritforge": {
+      "asset": "items/armor/armor/ring_mail"
+    }
+  },
+  {
+    "unique_crow_caw": {
+      "asset": "items/armor/armor/scale_mail"
+    }
+  },
+  {
+    "unique_shaftstop": {
+      "asset": "items/armor/armor/chain_mail"
+    }
+  },
+  {
+    "unique_duriels_shell": {
+      "asset": "items/armor/armor/breast_plate"
+    }
+  },
+  {
+    "unique_skullders_ire": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "unique_guardian_angel": {
+      "asset": "items/armor/armor/plate_mail"
+    }
+  },
+  {
+    "unique_toothrow": {
+      "asset": "items/armor/armor/field_plate"
+    }
+  },
+  {
+    "unique_atmas_wail": {
+      "asset": "items/armor/armor/gothic_plate"
+    }
+  },
+  {
+    "unique_black_hades": {
+      "asset": "items/armor/armor/full_plate_mail"
+    }
+  },
+  {
+    "unique_corpsemourn": {
+      "asset": "items/armor/armor/corpsemourn"
+    }
+  },
+  {
+    "unique_que_hegans_wisdon": {
+      "asset": "items/armor/armor/light_plate"
+    }
+  },
+  {
+    "unique_visceratuant": {
+      "asset": "items/armor/shield/pelta_lunata"
+    }
+  },
+  {
+    "unique_mosers_blessed_circle": {
+      "asset": "items/armor/shield/mosers_blessed_circle"
+    }
+  },
+  {
+    "unique_stormchaser": {
+      "asset": "items/armor/shield/stormchaser"
+    }
+  },
+  {
+    "unique_tiamats_rebuke": {
+      "asset": "items/armor/shield/steelclash"
+    }
+  },
+  {
+    "unique_kerkes_sanctuary": {
+      "asset": "items/armor/shield/bverrit_keep"
+    }
+  },
+  {
+    "unique_radimants_sphere": {
+      "asset": "items/armor/shield/the_ward"
+    }
+  },
+  {
+    "unique_lidless_wall": {
+      "asset": "items/armor/shield/lidless_wall"
+    }
+  },
+  {
+    "unique_lance_guard": {
+      "asset": "items/armor/shield/lance_guard"
+    }
+  },
+  {
+    "unique_venom_grip": {
+      "asset": "items/armor/glove/gloves_l"
+    }
+  },
+  {
+    "unique_gravepalm": {
+      "asset": "items/armor/glove/heavy_gloves"
+    }
+  },
+  {
+    "unique_ghoulhide": {
+      "asset": "items/armor/glove/bracers_m"
+    }
+  },
+  {
+    "unique_lavagout": {
+      "asset": "items/armor/glove/light_gauntlets"
+    }
+  },
+  {
+    "unique_hellmouth": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "unique_infernostride": {
+      "asset": "items/armor/boot/leather_boots"
+    }
+  },
+  {
+    "unique_waterwalk": {
+      "asset": "items/armor/boot/heavy_boots"
+    }
+  },
+  {
+    "unique_silkweave": {
+      "asset": "items/armor/boot/chain_boots"
+    }
+  },
+  {
+    "unique_wartraveler": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "unique_gorerider": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "unique_string_of_ears": {
+      "asset": "items/armor/belt/sash_l"
+    }
+  },
+  {
+    "unique_razortail": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "unique_gloomstrap": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "unique_snowclash": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "unique_thudergods_vigor": {
+      "asset": "items/armor/belt/girdle_h"
+    }
+  },
+  {
+    "unique_harlequin_crest": {
+      "asset": "items/armor/helmet/cap_hat"
+    }
+  },
+  {
+    "unique_veil_of_steel": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "unique_the_gladiators_bane": {
+      "asset": "items/armor/armor/studded_leather"
+    }
+  },
+  {
+    "unique_arkaines_valor": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "unique_blackoak_shield": {
+      "asset": "items/armor/shield/umbral_disk"
+    }
+  },
+  {
+    "unique_stormshield": {
+      "asset": "items/armor/shield/steelclash"
+    }
+  },
+  {
+    "unique_hellslayer": {
+      "asset": "items/weapon/axe/the_chieftan"
+    }
+  },
+  {
+    "unique_messerschmidts_reaver": {
+      "asset": "items/weapon/axe/brainhew"
+    }
+  },
+  {
+    "unique_baranars_star": {
+      "asset": "items/weapon/mace/bloodrise"
+    }
+  },
+  {
+    "unique_schaefers_hammer": {
+      "asset": "items/weapon/hammer/war_hammer"
+    }
+  },
+  {
+    "unique_the_cranium_basher": {
+      "asset": "items/weapon/hammer/great_maul"
+    }
+  },
+  {
+    "unique_lightsabre": {
+      "asset": "items/weapon/sword/lightsabre"
+    }
+  },
+  {
+    "unique_doombringer": {
+      "asset": "items/weapon/sword/blacktongue"
+    }
+  },
+  {
+    "unique_the_grandfather": {
+      "asset": "items/weapon/sword/the_patriarch"
+    }
+  },
+  {
+    "unique_wizardspike": {
+      "asset": "items/weapon/knife/dagger"
+    }
+  },
+  {
+    "unique_stormspire": {
+      "asset": "items/weapon/polearm/war_scythe"
+    }
+  },
+  {
+    "unique_eaglehorn": {
+      "asset": "items/weapon/bow/long_battle_bow"
+    }
+  },
+  {
+    "unique_windforce": {
+      "asset": "items/weapon/bow/long_war_bow"
+    }
+  },
+  {
+    "unique_bul_kathos_wedding_band": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_the_cats_eye": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_the_rising_sun": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_crescent_moon": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_maras_kaleidoscope": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_atmas_scarab": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_dwarf_star": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_raven_frost": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_highlords_wrath": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_saracens_chance": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_arreats_face": {
+      "asset": "items/armor/helmet/avenger_guard"
+    }
+  },
+  {
+    "unique_homunculus": {
+      "asset": "items/armor/voodoo_head/demon_head"
+    }
+  },
+  {
+    "unique_titans_revenge": {
+      "asset": "items/weapon/javelin/maiden_javelin"
+    }
+  },
+  {
+    "unique_lycanders_aim": {
+      "asset": "items/weapon/bow/reflex_bow"
+    }
+  },
+  {
+    "unique_lycanders_flank": {
+      "asset": "items/weapon/spear/maiden_pike"
+    }
+  },
+  {
+    "unique_the_oculus": {
+      "asset": "items/weapon/orb/dragon_stone"
+    }
+  },
+  {
+    "unique_herald_of_zakarum": {
+      "asset": "items/armor/shield/aerin_shield"
+    }
+  },
+  {
+    "unique_jalals_mane": {
+      "asset": "items/armor/pelt/spirit_mask"
+    }
+  },
+  {
+    "unique_the_scalper": {
+      "asset": "items/weapon/axe/throwing_axe"
+    }
+  },
+  {
+    "unique_bloodmoon": {
+      "asset": "items/weapon/sword/hexfire"
+    }
+  },
+  {
+    "unique_djinnslayer": {
+      "asset": "items/weapon/sword/blood_crescent"
+    }
+  },
+  {
+    "unique_deathbit": {
+      "asset": "items/weapon/knife/throwing_knife"
+    }
+  },
+  {
+    "unique_warshrike": {
+      "asset": "items/weapon/knife/warshrike"
+    }
+  },
+  {
+    "unique_gutsiphon": {
+      "asset": "items/weapon/bow/doomspittle"
+    }
+  },
+  {
+    "unique_razoredge": {
+      "asset": "items/weapon/axe/the_gnasher"
+    }
+  },
+  {
+    "unique_demonlimb": {
+      "asset": "items/weapon/club/stoutnail"
+    }
+  },
+  {
+    "unique_steelshade": {
+      "asset": "items/armor/helmet/coif_of_glory"
+    }
+  },
+  {
+    "unique_tomb_reaver": {
+      "asset": "items/weapon/polearm/poleaxe"
+    }
+  },
+  {
+    "unique_deathss_web": {
+      "asset": "items/weapon/wand/grim_wand"
+    }
+  },
+  {
+    "unique_natures_peace": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_seraphs_hymn": {
+      "asset": "items/misc/amulet/amulet2"
+    }
+  },
+  {
+    "unique_fleshripper": {
+      "asset": "items/weapon/knife/the_jade_tan_do"
+    }
+  },
+  {
+    "unique_horizons_tornado": {
+      "asset": "items/weapon/mace/flail"
+    }
+  },
+  {
+    "unique_stone_crusher": {
+      "asset": "items/weapon/hammer/war_hammer"
+    }
+  },
+  {
+    "unique_jadetalon": {
+      "asset": "items/weapon/h2h/katar"
+    }
+  },
+  {
+    "unique_shadowdancer": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "unique_cerebus": {
+      "asset": "items/armor/pelt/wolf_head"
+    }
+  },
+  {
+    "unique_tyraels_might": {
+      "asset": "items/armor/armor/victors_silk"
+    }
+  },
+  {
+    "unique_souldrain": {
+      "asset": "items/armor/glove/bracers_m"
+    }
+  },
+  {
+    "unique_runemaster": {
+      "asset": "items/weapon/axe/double_axe"
+    }
+  },
+  {
+    "unique_deathcleaver": {
+      "asset": "items/weapon/axe/war_axe"
+    }
+  },
+  {
+    "unique_executioners_justice": {
+      "asset": "items/weapon/axe/giant_axe"
+    }
+  },
+  {
+    "unique_stoneraven": {
+      "asset": "items/weapon/spear/maiden_spear"
+    }
+  },
+  {
+    "unique_leviathan": {
+      "asset": "items/armor/armor/field_plate"
+    }
+  },
+  {
+    "unique_wisp": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_gargoyles_bite": {
+      "asset": "items/weapon/javelin/throwing_spear"
+    }
+  },
+  {
+    "unique_lacerator": {
+      "asset": "items/weapon/axe/balanced_axe"
+    }
+  },
+  {
+    "unique_mang_songs_lesson": {
+      "asset": "items/weapon/staff/skullcollector"
+    }
+  },
+  {
+    "unique_viperfork": {
+      "asset": "items/weapon/spear/brandistock"
+    }
+  },
+  {
+    "unique_ethereal_edge": {
+      "asset": "items/weapon/axe/broad_axe"
+    }
+  },
+  {
+    "unique_demonhorns_edge": {
+      "asset": "items/armor/helmet/horned_helm"
+    }
+  },
+  {
+    "unique_the_reapers_toll": {
+      "asset": "items/weapon/polearm/scythe"
+    }
+  },
+  {
+    "unique_spiritkeeper": {
+      "asset": "items/armor/pelt/antlers"
+    }
+  },
+  {
+    "unique_hellrack": {
+      "asset": "items/weapon/bow/hellcast"
+    }
+  },
+  {
+    "unique_alma_negra": {
+      "asset": "items/armor/shield/rondache"
+    }
+  },
+  {
+    "unique_darkforge_spawn": {
+      "asset": "items/armor/voodoo_head/demon_head"
+    }
+  },
+  {
+    "unique_widowmaker": {
+      "asset": "items/weapon/bow/hellclap"
+    }
+  },
+  {
+    "unique_bloodravens_charge": {
+      "asset": "items/weapon/bow/hellclap"
+    }
+  },
+  {
+    "unique_ghostflame": {
+      "asset": "items/weapon/knife/blade"
+    }
+  },
+  {
+    "unique_shadowkiller": {
+      "asset": "items/weapon/h2h/shadowkiller"
+    }
+  },
+  {
+    "unique_gimmershred": {
+      "asset": "items/weapon/axe/throwing_axe"
+    }
+  },
+  {
+    "unique_griffons_eye": {
+      "asset": "items/armor/circlet/diadem"
+    }
+  },
+  {
+    "unique_windhammer": {
+      "asset": "items/weapon/hammer/maul"
+    }
+  },
+  {
+    "unique_thunderstroke": {
+      "asset": "items/weapon/javelin/maiden_javelin"
+    }
+  },
+  {
+    "unique_demons_arch": {
+      "asset": "items/weapon/javelin/short_spear"
+    }
+  },
+  {
+    "unique_boneflame": {
+      "asset": "items/armor/voodoo_head/gargoyle_head"
+    }
+  },
+  {
+    "unique_steelpillar": {
+      "asset": "items/weapon/spear/pike"
+    }
+  },
+  {
+    "unique_nightwings_veil": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "unique_crown_of_ages": {
+      "asset": "items/armor/helmet/crown"
+    }
+  },
+  {
+    "unique_andariels_visage": {
+      "asset": "items/armor/helmet/mask"
+    }
+  },
+  {
+    "unique_dragonscale": {
+      "asset": "items/armor/shield/aerin_shield"
+    }
+  },
+  {
+    "unique_steel_carapice": {
+      "asset": "items/armor/armor/full_plate_mail"
+    }
+  },
+  {
+    "unique_medusas_gaze": {
+      "asset": "items/armor/shield/bverrit_keep"
+    }
+  },
+  {
+    "unique_ravenlore": {
+      "asset": "items/armor/pelt/falcon_mask"
+    }
+  },
+  {
+    "unique_boneshade": {
+      "asset": "items/weapon/wand/gravenspine"
+    }
+  },
+  {
+    "unique_flamebellow": {
+      "asset": "items/weapon/sword/kinemils_awl"
+    }
+  },
+  {
+    "unique_fathom": {
+      "asset": "items/weapon/orb/dragon_stone"
+    }
+  },
+  {
+    "unique_wolfhowl": {
+      "asset": "items/armor/helmet/fanged_helm"
+    }
+  },
+  {
+    "unique_spirit_ward": {
+      "asset": "items/armor/shield/the_ward"
+    }
+  },
+  {
+    "unique_kiras_guardian": {
+      "asset": "items/armor/circlet/tiara"
+    }
+  },
+  {
+    "unique_ormus_robes": {
+      "asset": "items/armor/armor/quilted_armor"
+    }
+  },
+  {
+    "unique_gheeds_fortune": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_stormlash": {
+      "asset": "items/weapon/mace/flail"
+    }
+  },
+  {
+    "unique_halaberds_reign": {
+      "asset": "items/armor/helmet/assault_helmet"
+    }
+  },
+  {
+    "unique_spike_thorn": {
+      "asset": "items/armor/shield/swordback_hold"
+    }
+  },
+  {
+    "unique_draculs_grasp": {
+      "asset": "items/armor/glove/heavy_gloves"
+    }
+  },
+  {
+    "unique_frostwind": {
+      "asset": "items/weapon/sword/hellplague"
+    }
+  },
+  {
+    "unique_templars_might": {
+      "asset": "items/armor/armor/victors_silk"
+    }
+  },
+  {
+    "unique_eschutas_temper": {
+      "asset": "items/weapon/orb/sacred_globe"
+    }
+  },
+  {
+    "unique_firelizards_talons": {
+      "asset": "items/weapon/h2h/claws"
+    }
+  },
+  {
+    "unique_sandstorm_trek": {
+      "asset": "items/armor/boot/heavy_boots"
+    }
+  },
+  {
+    "unique_marrowwalk": {
+      "asset": "items/armor/boot/chain_boots"
+    }
+  },
+  {
+    "unique_heavens_light": {
+      "asset": "items/weapon/scepter/scepter"
+    }
+  },
+  {
+    "unique_arachnid_mesh": {
+      "asset": "items/armor/belt/sash_l"
+    }
+  },
+  {
+    "unique_nosferatus_coil": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "unique_metalgrid": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_verdugos_hearty_cord": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "unique_carrion_wind": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_giantskull": {
+      "asset": "items/armor/helmet/bone_helm"
+    }
+  },
+  {
+    "unique_ironward": {
+      "asset": "items/weapon/scepter/war_scepter"
+    }
+  },
+  {
+    "unique_annihilus": {
+      "asset": "items/misc/quest/mephisto_soul_stone"
+    }
+  },
+  {
+    "unique_ariocs_needle": {
+      "asset": "items/weapon/spear/spear"
+    }
+  },
+  {
+    "unique_cranebeak": {
+      "asset": "items/weapon/axe/mindrend"
+    }
+  },
+  {
+    "unique_nords_tenderizer": {
+      "asset": "items/weapon/club/felloak"
+    }
+  },
+  {
+    "unique_earthshifter": {
+      "asset": "items/weapon/hammer/great_maul"
+    }
+  },
+  {
+    "unique_wraithflight": {
+      "asset": "items/weapon/javelin/glaive"
+    }
+  },
+  {
+    "unique_bonehew": {
+      "asset": "items/weapon/polearm/bardiche"
+    }
+  },
+  {
+    "unique_ondals_wisdom": {
+      "asset": "items/weapon/staff/lazarus_spire"
+    }
+  },
+  {
+    "unique_the_reedeemer": {
+      "asset": "items/weapon/scepter/scepter"
+    }
+  },
+  {
+    "unique_headhunters_glory": {
+      "asset": "items/armor/shield/wall_of_the_eyeless"
+    }
+  },
+  {
+    "unique_steelrend": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "unique_rainbow_facet": {
+      "asset": "items/misc/gem/perfect_diamond"
+    }
+  },
+  {
+    "unique_hellfire_torch": {
+      "asset": "items/misc/torch/torch"
+    }
+  },
+  {
+    "unique_cold_rupture": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_flame_rift": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_crack_of_the_heavens": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_rotting_fissure": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_bone_break": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_black_cleft": {
+      "asset": "items/misc/charm/charm_large"
+    }
+  },
+  {
+    "unique_ars_aldiablolos": {
+      "asset": "items/armor/grimoires/ars_aldiablolos"
+    }
+  },
+  {
+    "unique_ars_torbaalos": {
+      "asset": "items/armor/grimoires/ars_aldiablolos"
+    }
+  },
+  {
+    "unique_ars_dulmephistos": {
+      "asset": "items/armor/grimoires/ars_aldiablolos"
+    }
+  },
+  {
+    "unique_measured_wrath": {
+      "asset": "items/armor/grimoires/measured_wrath"
+    }
+  },
+  {
+    "unique_dreadfang": {
+      "asset": "items/weapon/sword/two_handed_sword"
+    }
+  },
+  {
+    "unique_wraithstep": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "unique_bloodpact_shard": {
+      "asset": "items/weapon/knife/dirk"
+    }
+  },
+  {
+    "unique_sling": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_opalvein": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "unique_entropy_locket": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "unique_gheeds_wager": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "unique_unique_warlock_helm": {
+      "asset": "items/armor/helmet/unique_warlock_helm"
+    }
+  },
+  {
+    "unique_defenders_bile": {
+      "asset": "items/misc/../misc/body_part/fragment_poison"
+    }
+  },
+  {
+    "unique_guardians_thunder": {
+      "asset": "items/misc/../misc/body_part/fragment_lightning"
+    }
+  },
+  {
+    "unique_protectors_frost": {
+      "asset": "items/misc/../misc/body_part/fragment_cold"
+    }
+  },
+  {
+    "unique_defenders_fire": {
+      "asset": "items/misc/../misc/body_part/fragment_fire"
+    }
+  },
+  {
+    "unique_protectors_stone": {
+      "asset": "items/misc/../misc/body_part/fragment_physical"
+    }
+  },
+  {
+    "unique_guardians_light": {
+      "asset": "items/misc/../misc/body_part/fragment_magic"
+    }
+  },
+  {
+    "set_civerbs_ward": {
+      "asset": "items/armor/shield/stormguild"
+    }
+  },
+  {
+    "set_civerbs_icon": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_civerbs_cudgel": {
+      "asset": "items/weapon/scepter/grand_scepter"
+    }
+  },
+  {
+    "set_hsarus_iron_heel": {
+      "asset": "items/armor/boot/chain_boots"
+    }
+  },
+  {
+    "set_hsarus_iron_fist": {
+      "asset": "items/armor/shield/pelta_lunata"
+    }
+  },
+  {
+    "set_hsarus_iron_stay": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "set_cleglaws_tooth": {
+      "asset": "items/weapon/sword/hellplague"
+    }
+  },
+  {
+    "set_cleglaws_claw": {
+      "asset": "items/armor/shield/umbral_disk"
+    }
+  },
+  {
+    "set_cleglaws_pincers": {
+      "asset": "items/armor/glove/bracers_m"
+    }
+  },
+  {
+    "set_irathas_collar": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_irathas_cuff": {
+      "asset": "items/armor/glove/light_gauntlets"
+    }
+  },
+  {
+    "set_irathas_coil": {
+      "asset": "items/armor/helmet/crown"
+    }
+  },
+  {
+    "set_irathas_cord": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "set_isenharts_lightbrand": {
+      "asset": "items/weapon/sword/griswolds_edge"
+    }
+  },
+  {
+    "set_isenharts_parry": {
+      "asset": "items/armor/shield/the_ward"
+    }
+  },
+  {
+    "set_isenharts_case": {
+      "asset": "items/armor/armor/breast_plate"
+    }
+  },
+  {
+    "set_isenharts_horns": {
+      "asset": "items/armor/helmet/duskdeep"
+    }
+  },
+  {
+    "set_vidalas_barb": {
+      "asset": "items/weapon/bow/long_battle_bow"
+    }
+  },
+  {
+    "set_vidalas_fetlock": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "set_vidalas_ambush": {
+      "asset": "items/armor/armor/leather_armor"
+    }
+  },
+  {
+    "set_vidalas_snare": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_milabregas_orb": {
+      "asset": "items/armor/shield/steelclash"
+    }
+  },
+  {
+    "set_milabregas_rod": {
+      "asset": "items/weapon/scepter/war_scepter"
+    }
+  },
+  {
+    "set_milabregas_diadem": {
+      "asset": "items/armor/helmet/crown"
+    }
+  },
+  {
+    "set_milabregas_robe": {
+      "asset": "items/armor/armor/victors_silk"
+    }
+  },
+  {
+    "set_cathans_rule": {
+      "asset": "items/weapon/staff/battle_staff"
+    }
+  },
+  {
+    "set_cathans_mesh": {
+      "asset": "items/armor/armor/chain_mail"
+    }
+  },
+  {
+    "set_cathans_visage": {
+      "asset": "items/armor/helmet/mask"
+    }
+  },
+  {
+    "set_cathans_sigil": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_cathans_seal": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "set_tancreds_crowbill": {
+      "asset": "items/weapon/axe/mindrend"
+    }
+  },
+  {
+    "set_tancreds_spine": {
+      "asset": "items/armor/armor/goldskin"
+    }
+  },
+  {
+    "set_tancreds_hobnails": {
+      "asset": "items/armor/boot/leather_boots"
+    }
+  },
+  {
+    "set_tancreds_weird": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_tancreds_skull": {
+      "asset": "items/armor/helmet/wormskull"
+    }
+  },
+  {
+    "set_sigons_gage": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "set_sigons_visor": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "set_sigons_shelter": {
+      "asset": "items/armor/armor/gothic_plate"
+    }
+  },
+  {
+    "set_sigons_sabot": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "set_sigons_wrap": {
+      "asset": "items/armor/belt/girdle_h"
+    }
+  },
+  {
+    "set_sigons_guard": {
+      "asset": "items/armor/shield/bverrit_keep"
+    }
+  },
+  {
+    "set_infernal_cranium": {
+      "asset": "items/armor/helmet/war_bonnet"
+    }
+  },
+  {
+    "set_infernal_torch": {
+      "asset": "items/weapon/wand/grim_wand"
+    }
+  },
+  {
+    "set_infernal_sign": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "set_berserkers_headgear": {
+      "asset": "items/armor/helmet/coif_of_glory"
+    }
+  },
+  {
+    "set_berserkers_hauberk": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "set_berserkers_hatchet": {
+      "asset": "items/weapon/axe/double_axe"
+    }
+  },
+  {
+    "set_deaths_hand": {
+      "asset": "items/armor/glove/gloves_l"
+    }
+  },
+  {
+    "set_deaths_guard": {
+      "asset": "items/armor/belt/sash_l"
+    }
+  },
+  {
+    "set_deaths_touch": {
+      "asset": "items/weapon/sword/war_sword"
+    }
+  },
+  {
+    "set_angelic_sickle": {
+      "asset": "items/weapon/sword/krintizs_skewer"
+    }
+  },
+  {
+    "set_angelic_mantle": {
+      "asset": "items/armor/armor/ring_mail"
+    }
+  },
+  {
+    "set_angelic_halo": {
+      "asset": "items/misc/ring/ring"
+    }
+  },
+  {
+    "set_angelic_wings": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_arctic_horn": {
+      "asset": "items/weapon/bow/hellclap"
+    }
+  },
+  {
+    "set_arctic_furs": {
+      "asset": "items/armor/armor/quilted_armor"
+    }
+  },
+  {
+    "set_arctic_binding": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "set_arctic_mitts": {
+      "asset": "items/armor/glove/light_gauntlets"
+    }
+  },
+  {
+    "set_arcannas_sign": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_arcannas_deathwand": {
+      "asset": "items/weapon/staff/war_staff"
+    }
+  },
+  {
+    "set_arcannas_head": {
+      "asset": "items/armor/helmet/skull_cap"
+    }
+  },
+  {
+    "set_arcannas_flesh": {
+      "asset": "items/armor/armor/light_plate"
+    }
+  },
+  {
+    "set_natalyas_totem": {
+      "asset": "items/armor/helmet/wormskull"
+    }
+  },
+  {
+    "set_natalyas_mark": {
+      "asset": "items/weapon/h2h/natalyas_mark"
+    }
+  },
+  {
+    "set_natalyas_shadow": {
+      "asset": "items/armor/armor/scale_mail"
+    }
+  },
+  {
+    "set_natalyas_soul": {
+      "asset": "items/armor/boot/chain_boots"
+    }
+  },
+  {
+    "set_aldurs_stony_gaze": {
+      "asset": "items/armor/pelt/antlers"
+    }
+  },
+  {
+    "set_aldurs_deception": {
+      "asset": "items/armor/armor/full_plate_mail"
+    }
+  },
+  {
+    "set_aldurs_gauntlet": {
+      "asset": "items/weapon/mace/bloodrise"
+    }
+  },
+  {
+    "set_aldurs_advance": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "set_immortal_kings_will": {
+      "asset": "items/armor/helmet/avenger_guard"
+    }
+  },
+  {
+    "set_immortal_kings_soul_cage": {
+      "asset": "items/armor/armor/victors_silk"
+    }
+  },
+  {
+    "set_immortal_kings_detail": {
+      "asset": "items/armor/belt/girdle_h"
+    }
+  },
+  {
+    "set_immortal_kings_forge": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "set_immortal_kings_pillar": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "set_immortal_kings_stone_crusher": {
+      "asset": "items/weapon/hammer/maul"
+    }
+  },
+  {
+    "set_tal_rashas_fire_spun_cloth": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "set_tal_rashas_adjudication": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_tal_rashas_lidless_eye": {
+      "asset": "items/weapon/orb/dragon_stone"
+    }
+  },
+  {
+    "set_tal_rashas_howling_wind": {
+      "asset": "items/armor/armor/gothic_plate"
+    }
+  },
+  {
+    "set_tal_rashas_horadric_crest": {
+      "asset": "items/armor/helmet/mask"
+    }
+  },
+  {
+    "set_griswolds_valor": {
+      "asset": "items/armor/helmet/crown"
+    }
+  },
+  {
+    "set_griswolds_heart": {
+      "asset": "items/armor/armor/corpsemourn"
+    }
+  },
+  {
+    "set_griswoldss_redemption": {
+      "asset": "items/weapon/scepter/war_scepter"
+    }
+  },
+  {
+    "set_griswolds_honor": {
+      "asset": "items/armor/shield/crown_shield"
+    }
+  },
+  {
+    "set_trang_ouls_guise": {
+      "asset": "items/armor/helmet/wormskull"
+    }
+  },
+  {
+    "set_trang_ouls_scales": {
+      "asset": "items/armor/armor/full_plate_mail"
+    }
+  },
+  {
+    "set_trang_ouls_wing": {
+      "asset": "items/armor/voodoo_head/gargoyle_head"
+    }
+  },
+  {
+    "set_trang_ouls_claws": {
+      "asset": "items/armor/glove/bracers_m"
+    }
+  },
+  {
+    "set_trang_ouls_girth": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "set_mavinas_true_sight": {
+      "asset": "items/armor/circlet/diadem"
+    }
+  },
+  {
+    "set_mavinas_embrace": {
+      "asset": "items/armor/armor/field_plate"
+    }
+  },
+  {
+    "set_mavinas_icy_clutch": {
+      "asset": "items/armor/glove/light_gauntlets"
+    }
+  },
+  {
+    "set_mavinas_tenet": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "set_mavinas_caster": {
+      "asset": "items/weapon/bow/reflex_bow"
+    }
+  },
+  {
+    "set_telling_of_beads": {
+      "asset": "items/misc/amulet/amulet"
+    }
+  },
+  {
+    "set_laying_of_hands": {
+      "asset": "items/armor/glove/gloves_l"
+    }
+  },
+  {
+    "set_rite_of_passage": {
+      "asset": "items/armor/boot/leather_boots"
+    }
+  },
+  {
+    "set_spiritual_custodian": {
+      "asset": "items/armor/armor/quilted_armor"
+    }
+  },
+  {
+    "set_credendum": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "set_dangoons_teaching": {
+      "asset": "items/weapon/mace/dangoons_teaching"
+    }
+  },
+  {
+    "set_heavens_taebaek": {
+      "asset": "items/armor/shield/heavens_taebaek"
+    }
+  },
+  {
+    "set_haemosus_adament": {
+      "asset": "items/armor/armor/haemosus_adament"
+    }
+  },
+  {
+    "set_ondals_almighty": {
+      "asset": "items/armor/helmet/ondals_almighty"
+    }
+  },
+  {
+    "set_guillaumes_face": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "set_wilhelms_pride": {
+      "asset": "items/armor/belt/heavy_belt"
+    }
+  },
+  {
+    "set_magnus_skin": {
+      "asset": "items/armor/glove/heavy_gloves"
+    }
+  },
+  {
+    "set_wihtstans_guard": {
+      "asset": "items/armor/shield/mosers_blessed_circle"
+    }
+  },
+  {
+    "set_hwanins_splendor": {
+      "asset": "items/armor/helmet/crown_of_thieves"
+    }
+  },
+  {
+    "set_hwanins_refuge": {
+      "asset": "items/armor/armor/scale_mail"
+    }
+  },
+  {
+    "set_hwanins_seal": {
+      "asset": "items/armor/belt/belt_m"
+    }
+  },
+  {
+    "set_hwanins_justice": {
+      "asset": "items/weapon/polearm/voulge"
+    }
+  },
+  {
+    "set_sazabis_cobalt_redeemer": {
+      "asset": "items/weapon/sword/hellplague"
+    }
+  },
+  {
+    "set_sazabis_ghost_liberator": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "set_sazabis_mental_sheath": {
+      "asset": "items/armor/helmet/duskdeep"
+    }
+  },
+  {
+    "set_bul_kathos_sacred_charge": {
+      "asset": "items/weapon/sword/the_patriarch"
+    }
+  },
+  {
+    "set_bul_kathos_tribal_guardian": {
+      "asset": "items/weapon/sword/war_sword"
+    }
+  },
+  {
+    "set_cow_kings_horns": {
+      "asset": "items/armor/helmet/cap_hat"
+    }
+  },
+  {
+    "set_cow_kings_hide": {
+      "asset": "items/armor/armor/studded_leather"
+    }
+  },
+  {
+    "set_cow_kings_hoofs": {
+      "asset": "items/armor/boot/heavy_boots"
+    }
+  },
+  {
+    "set_najs_puzzler": {
+      "asset": "items/weapon/staff/lazarus_spire"
+    }
+  },
+  {
+    "set_najs_light_plate": {
+      "asset": "items/armor/armor/plate_mail"
+    }
+  },
+  {
+    "set_najs_circlet": {
+      "asset": "items/armor/circlet/circlet"
+    }
+  },
+  {
+    "set_warlords_conquest": {
+      "asset": "items/armor/glove/gaunlets_h"
+    }
+  },
+  {
+    "set_warlords_lust": {
+      "asset": "items/armor/helmet/great_helm"
+    }
+  },
+  {
+    "set_warlords_mantle": {
+      "asset": "items/armor/armor/full_plate_mail"
+    }
+  },
+  {
+    "set_warlords_crushers": {
+      "asset": "items/armor/boot/plate_boots"
+    }
+  },
+  {
+    "set_warlords_authority": {
+      "asset": "items/armor/belt/girdle_h"
+    }
+  },
+  {
+    "set_banes_oathmaker": {
+      "asset": "items/weapon/knife/banes_spire"
+    }
+  },
+  {
+    "set_banes_wraithskin": {
+      "asset": "items/armor/armor/hard_leather_armor"
+    }
+  },
+  {
+    "set_banes_authority": {
+      "asset": "items/armor/belt/light_belt"
+    }
+  },
+  {
+    "set_horazons_countenance": {
+      "asset": "items/armor/helmet/horazons_countenance"
+    }
+  },
+  {
+    "set_horazons_dominion": {
+      "asset": "items/armor/armor/splint_mail"
+    }
+  },
+  {
+    "set_horazons_hold": {
+      "asset": "items/armor/glove/gloves_l"
+    }
+  },
+  {
+    "set_horazons_legacy": {
+      "asset": "items/armor/boot/light_plate_boots"
+    }
+  },
+  {
+    "set_horazons_secrets": {
+      "asset": "items/armor/grimoires/ars_torbaalos"
+    }
+  }
+]

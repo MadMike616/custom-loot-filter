@@ -1,0 +1,16 @@
+* text=auto
+*.sprite binary
+*.png binary
+__pycache__ export-ignore
+*.pyc export-ignore
+*.exe export-ignore
+*.dll export-ignore
+*.lua export-ignore
+private* export-ignore
+
+tools/loot-filter-converter/LootFilterConverter.exe -text -export-ignore
+
+# Preserve the exact companion source bytes recorded in BUILD_INFO.json.
+tools/loot-filter-converter/src/*.py -text
+*.webp binary
+*.wav binary

@@ -1,0 +1,122 @@
+[
+  {
+    "resource": "editor-panel",
+    "standard": [
+      1560,
+      820
+    ],
+    "lowend": [
+      780,
+      410
+    ],
+    "source_png": "editor-panel.png",
+    "source_size": [
+      1730,
+      909
+    ],
+    "source_sha256": "3d7b988976dd9ecc7836f264f84295e13865d450c1cad5bd1e4389fbc7e03404",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  },
+  {
+    "resource": "editor-panel-tall",
+    "standard": [
+      1560,
+      1640
+    ],
+    "lowend": [
+      780,
+      820
+    ],
+    "source_png": "editor-panel-tall.png",
+    "source_size": [
+      1222,
+      1287
+    ],
+    "source_sha256": "1b9ee3348a462d33940e3a5e38696e20ec55fda81460311fa28038800ac575f5",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  },
+  {
+    "resource": "editor-panel-search",
+    "standard": [
+      2040,
+      1640
+    ],
+    "lowend": [
+      1020,
+      820
+    ],
+    "source_png": "editor-panel-search.png",
+    "source_size": [
+      1399,
+      1124
+    ],
+    "source_sha256": "6b5a49905279ffde06246b344d6bc36dfcac20cbc151071ef6ea3b2278d75b0c",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  },
+  {
+    "resource": "editor-panel-validation",
+    "standard": [
+      1560,
+      1040
+    ],
+    "lowend": [
+      780,
+      520
+    ],
+    "source_png": "editor-panel-validation.png",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "source_sha256": "cbb5be821e0e178160e94d803b58e023bf5becad88df6de9aed970b1a4707b2c",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  },
+  {
+    "resource": "editor-help-panel",
+    "standard": [
+      720,
+      820
+    ],
+    "lowend": [
+      360,
+      410
+    ],
+    "source_png": "editor-help-panel.png",
+    "source_size": [
+      1175,
+      1338
+    ],
+    "source_sha256": "99960907ce47079c5f7e3fc9df510faf4cbd7beef6ffc7f76da4a916d2de1379",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  },
+  {
+    "resource": "editor-preview-panel",
+    "standard": [
+      390,
+      510
+    ],
+    "lowend": [
+      195,
+      255
+    ],
+    "source_png": "editor-preview-panel.png",
+    "source_size": [
+      1097,
+      1434
+    ],
+    "source_sha256": "c4d0bfd57d8c84248bc9f7349800034670bfd4e951b1406108de026e08fc810f",
+    "frame_reference": "editor-panel-search",
+    "frame_band": 32,
+    "frame_corner": 64
+  }
+]

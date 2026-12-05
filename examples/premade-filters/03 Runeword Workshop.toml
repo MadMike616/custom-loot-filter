@@ -1,0 +1,72 @@
+# Premade filter by MadMike. MIT. Edit a copy to customize it.
+[custom-loot-filter]
+description = "Rune and base hunting. Chat for Pul–Zod; all other runes remain highlighted. Ethereal bases get priority. Hides nothing."
+
+[[custom-loot-filter.rules]]
+comment = "{pink}Pul through Zod"
+codes = ["r21", "r22", "r23", "r24", "r25", "r26", "r27", "r28", "r29", "r30", "r31", "r32", "r33"]
+border = "purple"
+notify = "Rune: {item}"
+
+[[custom-loot-filter.rules]]
+comment = "{orange}Every other rune"
+itype = ["rune"]
+border = "orange"
+
+[[custom-loot-filter.rules]]
+comment = "{purple}Ethereal socketed bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+sockets = [1, 2, 3, 4, 5, 6]
+runeword = false
+ethereal = true
+border = "purple"
+label = "{item} [{purple}Base]"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Other socketed bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+sockets = [1, 2, 3, 4, 5, 6]
+runeword = false
+border = "white"
+label = "{item} [Base]"
+
+[[custom-loot-filter.rules]]
+comment = "{purple}Unsocketed ethereal elite bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+rarity = ["elite"]
+sockets = [0]
+ethereal = true
+runeword = false
+border = "purple"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Unsocketed superior elite bases"
+itype = ["weap", "armo"]
+qualities = ["superior"]
+rarity = ["elite"]
+sockets = [0]
+runeword = false
+border = "white"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Flawless and perfect gems"
+itype = ["gem3", "gem4"]
+border = "green"
+
+[[custom-loot-filter.rules]]
+comment = "{blue}Other gems and jewels"
+itype = ["gem", "jewl"]
+border = "blue"
+
+[[custom-loot-filter.rules]]
+comment = "{gold}Unique items"
+qualities = ["unique"]
+border = "gold"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Set items"
+qualities = ["set"]
+border = "green"

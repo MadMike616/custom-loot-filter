@@ -1,0 +1,92 @@
+# Premade filter by MadMike. MIT. Edit a copy to customize it.
+[custom-loot-filter]
+description = "Quiet chat: only Vex–Zod. Keeps elite, ethereal, socketed, class and staff/rod bases visible. Hides only inferior and ordinary unsocketed non-elite equipment as described in FILTERS.md."
+
+[[custom-loot-filter.rules]]
+comment = "{pink}Vex through Zod"
+codes = ["r26", "r27", "r28", "r29", "r30", "r31", "r32", "r33"]
+border = "purple"
+notify = "{pink}Rune: {item}{default} [Keep]"
+
+[[custom-loot-filter.rules]]
+comment = "{gold}Unique items"
+qualities = ["unique"]
+border = "gold"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Set items"
+qualities = ["set"]
+border = "green"
+
+[[custom-loot-filter.rules]]
+comment = "{orange}Other runes"
+itype = ["rune"]
+border = "orange"
+
+[[custom-loot-filter.rules]]
+comment = "{yellow}Rare and crafted items"
+qualities = ["rare", "crafted"]
+border = "yellow"
+
+[[custom-loot-filter.rules]]
+comment = "{blue}Magic jewelry, charms and jewels"
+itype = ["ring", "amul", "circ", "char", "jewl"]
+qualities = ["magic"]
+border = "blue"
+
+[[custom-loot-filter.rules]]
+comment = "{green}Flawless and perfect gems"
+itype = ["gem3", "gem4"]
+border = "green"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Keep quest items"
+itype = ["ques"]
+hide = false
+border = "white"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Keep all socketed bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+sockets = [1, 2, 3, 4, 5, 6]
+runeword = false
+hide = false
+border = "white"
+
+[[custom-loot-filter.rules]]
+comment = "{purple}Keep ethereal bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+ethereal = true
+hide = false
+border = "purple"
+
+[[custom-loot-filter.rules]]
+comment = "{white}Keep elite bases"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+rarity = ["elite"]
+hide = false
+
+[[custom-loot-filter.rules]]
+comment = "{white}Keep class and staff/rod bases"
+itype = ["clas", "rod"]
+qualities = ["normal", "superior"]
+hide = false
+
+[[custom-loot-filter.rules]]
+comment = "{gray}Hide inferior equipment"
+itype = ["weap", "armo"]
+qualities = ["inferior"]
+hide = true
+
+[[custom-loot-filter.rules]]
+comment = "{gray}Hide ordinary unsocketed equipment"
+itype = ["weap", "armo"]
+qualities = ["normal", "superior"]
+rarity = ["normal", "exceptional"]
+sockets = [0]
+ethereal = false
+runeword = false
+hide = true
