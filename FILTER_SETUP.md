@@ -1,6 +1,6 @@
 # Custom Loot Filter setup
 
-**Currently compatible only with D2RLoader 1.3.1. Other versions may have unexpected effects.**
+**D2RLoader 1.4.1-beta / Plugin ABI 5.**
 
 Use the in-game editor for ordinary changes. Save Field updates the draft; Save & Apply validates, saves and activates it. Keep a personal copy of a preset before changing it. The five supplied filters are described in FILTERS.md. Installation and loose-data requirements are in [README.md](README.md).
 

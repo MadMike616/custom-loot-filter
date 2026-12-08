@@ -1,5 +1,7 @@
 # Custom Loot Filter
 
+Current release: **1.0.3**. Windows x64; **D2RLoader 1.4.1-beta / Plugin ABI 5**. Built with PluginSDK 0.5.0, pinned to `8d6bf3633554800f0f870d9ae84fc1935ce223a3`. Existing native byte/layout validation remains enabled.
+
 A D2RLoader plugin by **MadMike** for offline play. Create and switch loot filters in game, customize ground labels, backgrounds and borders, and send private drop notifications to the normal chat window. MIT License.
 
 [Download 1.0.0](https://github.com/MadMike616/custom-loot-filter/releases/tag/v1.0.0) · [Screenshots](SCREENSHOTS.md) · [Silent demo video](https://github.com/MadMike616/custom-loot-filter/releases/download/v1.0.0/custom-loot-filter-demo-1080p.mp4)
@@ -10,7 +12,6 @@ A D2RLoader plugin by **MadMike** for offline play. Create and switch loot filte
 
 ## Install and start
 
-**Currently compatible only with D2RLoader 1.3.1. Other versions may have unexpected effects.**
 
 1. Close the game and D2RLoader. Extract the release ZIP into the active mod's root folder. The DLL belongs at `mods/<mod name>/d2rloader/plugins/d2rl-custom-loot-filter.dll`.
 2. Back up and keep existing settings and personal filters when updating. Keep any edited preset when extracting an update, or save it under a new name first. Load only one copy of this plugin DLL.
@@ -92,9 +93,8 @@ The converter scans only its own folder, preserves the Lua and existing output f
 
 ## Compatibility and language
 
-**Currently compatible only with D2RLoader 1.3.1. Other versions may have unexpected effects.**
 
-Requires D2RLoader **Plugin ABI 4**, with the SDK **0.4.0** lifecycle, UI-thread/game-thread, resources, panels, widgets, shared events and bindable-input services. Audited against D2R **3.4.95032** and D2RLoader **1.3.1-beta**. Native paths validate expected instructions and owned widget state before use; incompatible paths fail closed and report actionable errors. This is not a guarantee of compatibility with other game/loader builds or plugins intercepting the same label functions. See [HOOK_INVENTORY.md](HOOK_INVENTORY.md).
+Requires D2RLoader **Plugin ABI 5**, with the SDK **0.5.0** lifecycle, UI-thread/game-thread, resources, panels, widgets, shared events and bindable-input services. Audited against D2R **3.4.95032** and D2RLoader **1.4.1-beta**. Native paths validate expected instructions and owned widget state before use; incompatible paths fail closed and report actionable errors. This is not a guarantee of compatibility with other game/loader builds or plugins intercepting the same label functions. See [HOOK_INVENTORY.md](HOOK_INVENTORY.md).
 
 The editor supplies 13 game locales. Catalogs prefer the active mod's loose JSON translations, then native strings and readable code/table fallbacks. Filter names and user-written comments/text remain as entered. Restart after changing source tables or localization files. Basic editor controls work with the public runtime's 64-byte WidgetService; optional services improve measurement and previews. Smooth label animation uses the verified HD rendering path. Notifications and borders remain static.
 
@@ -151,7 +151,7 @@ Review the prepared copy, back up the existing target under `mods/<mod name>/bac
 
 ## Build and package
 
-Use the Visual Studio x64 Developer Command Prompt, CMake 3.29 or newer and official PluginSDK **0.4.0** headers. The plugin uses C++20. Keep generated headers and compiler output outside this source tree.
+Use the Visual Studio x64 Developer Command Prompt, CMake 3.29 or newer and official PluginSDK **0.5.0** headers. The plugin uses C++20. Keep generated headers and compiler output outside this source tree.
 
 ```text
 cmake -S . -B ../build-custom-loot-filter -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DD2RL_SDK_ROOT="<PluginSDK/SDK-0.4.0>"
@@ -177,3 +177,8 @@ Original sprites and their build/export tools stay in `resources/` and `tools/`;
 MIT License; see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The converter's bundled runtime notices accompany its EXE.
 
 > If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+
+## Testing update 1.0.1
+
+Avoids repeated empty shine-table clearing and reuses the label style for its border. Built with the documented SDK 0.5.0 / Plugin ABI 5 interface. Native hook targets and expected-byte witnesses are unchanged. In-game verification is pending.

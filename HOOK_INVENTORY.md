@@ -6,11 +6,11 @@
 |---|---|
 | Plugin name | Custom Loot Filter |
 | Plugin ID | custom-loot-filter |
-| Release version | 1.0.0 |
-| Inventory updated | 2026-12-06 |
-| Source revision | v1.0.0 release source |
-| D2R build(s) audited | D2R 3.4.95032 with D2RLoader 1.3.1-beta (static audit) |
-| D2RLoader SDK / Plugin ABI | 0.4.0 / 4 |
+| Release version | 1.0.3 |
+| Inventory updated | 2026-12-08 |
+| Source revision | Release runtime/config SHA-256 a99d9d25900594f450c5f1bbe776f5104db08588bc733ba9e1517325f3162df5 |
+| D2R build(s) audited | D2R 3.4.95032 / loader-Core 1.4.1 read-only code capture; live feature retest pending |
+| D2RLoader SDK / Plugin ABI | SDK 0.5.0, ABI 5 |
 | Audit status | Complete |
 
 ## Scope and method
@@ -21,7 +21,7 @@ Audited the release's `src/` native/OS interception code, registration paths, li
 
 | Site ID | Type | Target | Address / identifier | Operation | Guard / validation | Source reference | Notes |
 |---|---|---|---|---|---|---|---|
-| H-01 | Inline | Client new-ground-item receive handler | RVA 0x1C6B60 | Forwards the item creation packet to the original handler, then observes the new client unit. | Checks the 14-byte prologue, item-action dispatcher and case table, packet decode and item layout, fresh-drop flag and falling mode, offline game mode, and loader chat contract. | `src/plugin.cpp` — ObserveNewGroundItem, D2RLoaderLoadPlugin | Receives world-item action 0. Inventory drops normally use action 2. The plugin remembers matching item IDs for the current game. |
+| H-01 | Inline | Client new-ground-item receive handler | RVA 0x1C6B60 | Forwards the item creation packet to the original handler, then observes the new client unit. | Checks the 14-byte callee prologue, packet decode and item layout, fresh-drop flag and falling mode, offline game mode, and SDK local-chat service fields. | `src/plugin.cpp` — ObserveNewGroundItem, D2RLoaderLoadPlugin | Receives world-item action 0. Inventory drops normally use action 2. The plugin remembers matching item IDs for the current game. |
 | H-02 | Inline | Shared ground-label renderer | RVA 0x1FA8E0 | Forwards native drawing with selected background and temporary animated text colors, then adds a border to matching labels. | Checks expected entry bytes, both input paths' calls and item ID layout, the rectangle coordinate transform and draw helper, background/text argument witnesses and pairing, and gameplay session. | `src/plugin.cpp` — PaintGroundLabel, InstallBorderHook | Installed after byte validation so profiles can enable borders without restarting. The game thread supplies the rule match for the label's item ID. |
 | H-03 | Inline | Ground-label formatter | RVA 0x1FA9F0 | Rejects hidden candidates and scopes custom name writing before text measurement. | Checks expected entry bytes and three native caller sequences, including both keyboard paths and the controller path. At runtime checks return address, label arguments, client item header, and session. | `src/plugin.cpp` — FormatGroundLabel, InstallLabelFilterHook | Installed after validation to support live profile switching. Rule evaluation uses the local game thread. |
 | H-04 | Inline | Item ground-name writer | RVA 0xCBEB0 | Applies a label template before the formatter measures its dimensions. Animation no longer inserts color markers. | Checks entry bytes, the formatter call and 128-byte capacity, and the native bounded UTF-8 copy. At runtime restricts writes to the active formatter's unit and destination and the verified caller. | `src/plugin.cpp` — WriteGroundName, InstallLabelTextHook | Installed after validation for live template changes. Overflow keeps the native name. |
@@ -55,3 +55,12 @@ Preview animation uses immutable paint snapshots, retained owned widgets and ver
 The user confirmed successful dense cow-level stress testing, ground-model/label/common-shine hiding and the final Shift/Ctrl reveal fix before authorizing release. Automated matching, parser, lifecycle, persistence, native-contract refusal, modifier/focus, editor, 113 layout scenes, resource and package checks supplement those observations. No comprehensive compatibility testing with other label-hook plugins or other game/loader builds has been performed.
 
 Source and packages contain exactly five approved gameplay filters; private QA and personal filters are excluded. The optional portable converter and its required runtime notices are distributed with source and releases. Game-derived resource notices remain in THIRD_PARTY_NOTICES.md.
+
+2026-12-06 optimization refresh: Avoids repeated empty shine-table clearing and reuses the label style for its border. The interception-site table and native byte-contract sources were compared with the baseline and are unchanged. SDK 0.5.0 / ABI 5 retained by user decision. Live testing is pending.
+
+ABI 5 migration (2026-12-06): source-owned hook sites and expected-byte witnesses are retained from this plugin's own baseline. Rebuilt for D2RLoader 1.4.0-beta. Existing audit limitations remain; in-game verification is pending.
+
+2026-12-07 loader 1.4.1 repair: Adapted the supplied 1.4.0 port findings for 1.4.1: removed obsolete item-dispatcher/chat witnesses, retained packet/callee/item-layout checks, replaced private chat calls with checked SDK postLocalLine, replaced private UI-manager slots with owned native panel lookup, and requalified stat/area helper witnesses. All 100 retained native contracts match the read-only capture. Ten interception sites remain unchanged; optimized editor/input/layout behavior, filters and resources retained. Korean-only IME changes were not imported. In-game feature/lifecycle checks remain pending. Historical audit notes above describe their stated baseline, not new runtime validation.
+
+
+Release preparation 2026-12-08: verified against the authoritative repaired source. Native profiles, assembly adapters, interception addresses and expected byte contracts are unchanged. Only the normal-probability Release build is distributed.

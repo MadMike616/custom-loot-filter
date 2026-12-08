@@ -5,9 +5,8 @@ bool Verified() noexcept {
 }
 std::uintptr_t Panel() noexcept {
     if(!Verified())return 0;
-    std::uintptr_t slot{},manager{};if(!Read(CoreBase+0x701bb0,slot) || !Read(slot,manager) || !manager)return 0;
-    using Lookup=std::uintptr_t(__fastcall*)(std::uintptr_t,const char*);
-    const auto panel=reinterpret_cast<Lookup>(Context->exeBase+0x89f760)(manager,"custom-loot-filter/LootTextPreview");
+    using LookupPanel=std::uintptr_t(__fastcall*)(const char*);
+    const auto panel=reinterpret_cast<LookupPanel>(Context->exeBase+0x846170)("custom-loot-filter/LootTextPreview");
     std::uint8_t active{},visible{};
     return EditorNative::Named(panel,"custom-loot-filter/LootTextPreview") && Read(panel+0x50,active) && active
         && Read(panel+0x51,visible) && visible?panel:0;

@@ -15,14 +15,7 @@ inline bool Verify() noexcept {
         if(w.bytes.size()>bytes.size() || !ReadBytes(Context->exeBase+w.rva,bytes.data(),w.bytes.size())
             || !std::equal(w.bytes.begin(),w.bytes.end(),bytes.begin()))return false;
     }
-    for(const auto& w:CoreWitnesses) {
-        std::array<unsigned char,512> bytes{};
-        if(w.bytes.size()>bytes.size() || !ReadBytes(CoreBase+w.rva,bytes.data(),w.bytes.size())
-            || !std::equal(w.bytes.begin(),w.bytes.end(),bytes.begin()))return false;
-    }
-    std::uintptr_t lookup{},child{};
-    if(!Read(CoreBase+0x7034d8,lookup) || lookup!=Context->exeBase+0x89f760
-        || !Read(CoreBase+0x703250,child) || child!=Context->exeBase+0x855c90)return false;
+    if(!Context->CheckExpectedBytes(0x846170, TopLevelPanelBytes, sizeof(TopLevelPanelBytes)))return false;
     std::array<unsigned char,sizeof(HoveredBytes)> hover{};
     hoverReady=ReadBytes(Context->exeBase+0x876180,hover.data(),hover.size())
         && std::equal(std::begin(HoveredBytes),std::end(HoveredBytes),hover.begin());
@@ -39,10 +32,9 @@ inline bool IsType(std::uintptr_t widget,std::uintptr_t table) noexcept {
 }
 inline std::uintptr_t Find(const char* name) noexcept {
     if(!ready)return 0;
-    std::uintptr_t slot{},manager{};
-    if(!Read(CoreBase+0x701bb0,slot) || !Read(slot,manager) || !manager)return 0;
+    using LookupPanel=std::uintptr_t(__fastcall*)(const char*);
     using Lookup=std::uintptr_t(__fastcall*)(std::uintptr_t,const char*);
-    const auto panel=reinterpret_cast<Lookup>(Context->exeBase+0x89f760)(manager,"custom-loot-filter/LootFilterEditor");
+    const auto panel=reinterpret_cast<LookupPanel>(Context->exeBase+0x846170)("custom-loot-filter/LootFilterEditor");
     std::uint8_t active{},visible{};
     if(!Named(panel,"custom-loot-filter/LootFilterEditor") || !Read(panel+0x50,active)
         || !Read(panel+0x51,visible) || !active || !visible)return 0;

@@ -32,3 +32,10 @@ inline constexpr Witness FocusWitnesses[]{{0x868230,FocusOwnedInputBytes},{0x858
 inline constexpr Witness GameWitnesses[]{{0x89f760,FindPanelBytes},{0x89f7f0,PanelArraysBytes},{0x855c90,FindChildBytes},{0x855d25,ChildArrayBytes},{0x88dff0,SetInputBytes},{0x8876d4,InputTypeBytes},{0x88b0fe,AlwaysAcceptBytes},{0x8562a0,RectBytes},{0x857570,SetXBytes},{0x8952b0,ScrollValueBytes},{0x8934ea,ScrollTypeBytes},{0x893a5c,ScrollFieldBytes},{0x876160,FocusedBytes},{0x846020,FocusManagerBytes},{0x887b30,InsertTextBytes},{0x88b280,KeyInputBytes},{0x888610,CopyTextBytes},{0x88e100,PasteTextBytes},{0x88cfd0,DeleteSelectionBytes}};
 inline constexpr Witness CoreWitnesses[]{{0x4972d7,CoreInputGetterBytes},{0x4953f0,CoreWidgetBytes},{0x496bf8,CorePanelLookupBytes}};
 }
+
+namespace EditorNative {
+inline constexpr unsigned char TopLevelPanelBytes[]{
+	0x48, 0x8B, 0xD1, 0x48, 0x8B, 0x0D, 0xF6, 0x9F,
+	0xBF, 0x02, 0x48, 0x85, 0xC9, 0x0F, 0x85, 0xDD,
+	0x95, 0x05, 0x00, 0x33, 0xC0, 0xC3};
+}

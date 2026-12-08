@@ -6,7 +6,7 @@ from verify_distribution import verify_source, verify_archive
 
 ROOT_FILES = {'AGENTS.md','CMakeLists.txt','README.md','FILTER_SETUP.md','SKILL_EFFECTS.md',
               'SCREENSHOTS.md','CHANGELOG.md','HOOK_INVENTORY.md','HOOK_INVENTORY_TEMPLATE.md','LICENSE',
-              'THIRD_PARTY_NOTICES.md','.gitignore','.gitattributes'}
+              'THIRD_PARTY_NOTICES.md','.gitignore','.gitattributes','COMPATIBILITY.md','RELEASE_NOTES.md','SDK-0.5.0-LICENSE'}
 ROOT_DIRS = {'src','resources','cmake','config','examples','tools','docs'}
 
 if __name__ == '__main__':

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3 - 2026-12-08
+
+- Restore editor and filtering compatibility with D2RLoader 1.4.1.
+- Use supported loader chat services and validated native panel discovery.
+- Retain existing presets, personal filters, artwork, sounds and converter support.
+
 ## 1.0.0
 
 First public release.

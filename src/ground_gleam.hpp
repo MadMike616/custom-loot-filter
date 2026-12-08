@@ -20,6 +20,7 @@ inline std::array<Saved,8192> Changed{};
 inline std::mutex Mutex;
 inline std::uint64_t SavedSession{};
 inline std::atomic_uint ChangedCount{};
+inline bool TableDirty{}; // Protected by Mutex; tracks entries/tombstones since the last clear.
 
 // Generation-bearing entity IDs are checked before the native component lookup.
 // A stale particle pointer is never dereferenced or used for restoration.
@@ -71,7 +72,7 @@ void ApplyParticle(std::uintptr_t registry,std::uint32_t entity,void* particle,
     if(hide) {
         if(!saved) {
             if(!empty || !enabled)return;
-            *empty={registry,address,session,entity,owner,overlay,enabled!=0};saved=empty;++ChangedCount;
+            *empty={registry,address,session,entity,owner,overlay,enabled!=0};saved=empty;++ChangedCount;TableDirty=true;
         }
         if(enabled)SetEnabled(particle,false);
     } else if(saved) {
@@ -94,7 +95,11 @@ void Apply(void* context,void* unit) noexcept {
         || !Read(reinterpret_cast<std::uintptr_t>(unit)+0x78,graphics) || !graphics
         || !Read(graphics+0x440,node))return;
     std::lock_guard lock(Mutex);
-    if(SavedSession!=session || !ChangedCount.load()) {Changed={};ChangedCount=0;SavedSession=session;}
+    // Reclaim tombstones once after the last tracked particle disappears. An
+    // already empty table needs no 320 KiB clear for every hidden item/frame.
+    if(SavedSession!=session || (!ChangedCount.load() && TableDirty)) {
+        Changed={};ChangedCount=0;SavedSession=session;TableDirty=false;
+    }
     for(unsigned depth=0;node && depth<64;++depth) {
         std::uint32_t code{},id{};std::uintptr_t next{};
         if(!Read(node+4,code) || !Read(node+0xA8,id)
@@ -138,5 +143,6 @@ void Restore() noexcept {
     }
     SavedSession=0;
     ChangedCount=0;
+    TableDirty=false;
 }
 }

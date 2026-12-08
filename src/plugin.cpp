@@ -41,7 +41,7 @@ constexpr D2RL::PluginInfo Info{
     .abiVersion = D2RL_PLUGIN_ABI_VERSION,
     .id = "custom-loot-filter",
     .name = "Custom Loot Filter",
-    .version = "1.0.0",
+    .version = "1.0.3",
     .author = "MadMike",
     .description = "Shows private drop notices and filters ground labels in offline play.",
     .flags = D2RL::PluginFlags::Client | D2RL::PluginFlags::NativeHooks,
@@ -60,40 +60,11 @@ struct ClientUnit {
 static_assert(offsetof(ClientUnit, id) == 8 && offsetof(ClientUnit, mode) == 0xC
     && offsetof(ClientUnit, itemData) == 0x10);
 
-struct ChatText {
-    const char* data;
-    std::uint64_t length;
-    std::uint64_t capacity;
-};
-
-constexpr std::uint64_t InlineStringStorage = 1ULL << 63;
-
-// Mirrors the local system entry created by D2RCore. The high bit marks the
-// empty string as inline storage, which remains valid for the synchronous call.
-struct ChatCategory {
-    std::uint32_t type{4};
-    std::uint32_t reserved{};
-    char* text{empty};
-    std::uint64_t length{};
-    std::uint64_t capacity{InlineStringStorage | 15};
-    char empty[16]{};
-};
-static_assert(offsetof(ChatCategory, text) == 8 && offsetof(ChatCategory, empty) == 0x20);
-
-struct ChatOptional {
-    std::uint64_t value{};
-    std::uint64_t present{};
-};
-static_assert(offsetof(ChatText, length) == 8 && offsetof(ChatOptional, present) == 8);
-
 using GroundHandler = void(__fastcall*)(const void*);
 using GetCodeFn = std::uint32_t(__fastcall*)(const void*);
 using GetGroundPaletteFn = std::uint32_t(__fastcall*)(const void*);
 using ReadStatFn = std::int32_t(__fastcall*)(const void*, std::int32_t, std::int32_t) noexcept;
 using FindServerUnitFn = const void*(__fastcall*)(const void*, std::uint32_t, std::uint32_t) noexcept;
-using GetChatStateFn = void*(__fastcall*)();
-using PushChatEntryFn = void(__fastcall*)(void*, const ChatText*, std::uint32_t, bool,
-    ChatCategory*, ChatOptional*, ChatOptional*, ChatOptional*, ChatOptional*, bool);
 using PaintLabelFn = void(__fastcall*)(const void*, const void*, const void*) noexcept;
 using FormatLabelFn = std::uint8_t(__fastcall*)(const void*, void*, void*, std::uint32_t,
     std::uint32_t, std::uint8_t) noexcept;
@@ -106,6 +77,7 @@ const D2RL::PluginContext* Context{};
 const D2RL::LifecycleService* Lifecycle{};
 const D2RL::ThreadService* Threads{};
 const D2RL::LocalizationService* Localization{};
+const D2RL::ChatCommandService* LocalChat{};
 Iht::Connection SettingsMenu;
 std::uintptr_t CoreBase{};
 void* OriginalGroundHandler{};
@@ -120,8 +92,6 @@ GetGroundPaletteFn GetGroundPalette{};
 ReadStatFn ReadItemStat{};
 FindServerUnitFn FindServerUnit{};
 D2RL::Reimplementations::GetLevelIdFromUnitFn GetItemLevel{};
-GetChatStateFn GetChatState{};
-PushChatEntryFn PushChatEntry{};
 bool EtherealFlagsVerified{};
 bool RunewordFlagsVerified{};
 bool RecordIndexVerified{};
@@ -269,12 +239,19 @@ bool IsFreshDrop(const ClientUnit& item) noexcept {
         && (flags & NewDropFlag) != 0;
 }
 
-bool ChatTargetsMatch() noexcept {
-    std::uintptr_t getter{}, append{};
-    return Read(CoreBase + Native::CoreGetChatStateSlot, getter)
-        && getter == Context->exeBase + Native::GetChatState.rva
-        && Read(CoreBase + Native::CorePushChatEntrySlot, append)
-        && append == Context->exeBase + Native::AppendChat.rva;
+bool ChatTargetsMatch() noexcept { return LocalChat && LocalChat->postLocalLine; }
+void PostLocalChatLine(std::string_view line) {
+    if(!ChatTargetsMatch() || line.empty())return;
+    std::string text(line);
+    constexpr auto limit=D2RL::ChatCommands::MaxReplyBytes;
+    if(text.size()>limit) {
+        std::size_t end=limit-3;
+        while(end && (static_cast<unsigned char>(text[end])&0xc0)==0x80)--end;
+        const auto marker=text.rfind("\xEE\x81\xBE",end);
+        if(marker!=text.npos && marker+4>end)end=marker;
+        text.resize(end);text+="...";
+    }
+    (void)LocalChat->postLocalLine(Context,text.c_str());
 }
 
 void PrepareNoticeName(char* name, std::size_t length) noexcept {
@@ -322,7 +299,7 @@ std::string_view ItemReferenceName(std::uint32_t code,char* buffer,std::size_t c
     std::snprintf(buffer,capacity,"%s",raw.data());return buffer;
 }
 
-void ShowNotice(void* chat, Notice notice) noexcept {
+void ShowNotice(void*, Notice notice) noexcept {
     const auto codeText = UnpackCode(notice.code);
     char key[12]{};
     std::snprintf(key, sizeof(key), "d2r:%s", codeText.data());
@@ -370,11 +347,7 @@ void ShowNotice(void* chat, Notice notice) noexcept {
             textColor=DefaultTextColor;explicitColor=false;if(!color(textColor))return;++i;
         } else {if(!append(remaining.substr(0,1)))return;++i;}
     }
-    const ChatText text{line, length, InlineStringStorage | (sizeof(line) - 1)};
-    ChatCategory category;
-    ChatOptional optional[4]{};
-    PushChatEntry(chat, &text, DefaultTextColor-'0', false, &category, &optional[0], &optional[1],
-        &optional[2], &optional[3], false);
+    PostLocalChatLine(std::string_view(line,length));
 }
 
 void __cdecl FlushNotices(const D2RL::PluginContext*, void*) noexcept {
@@ -399,9 +372,7 @@ void __cdecl FlushNotices(const D2RL::PluginContext*, void*) noexcept {
         Active.store(false);
         return;
     }
-    if (auto* chat = chatWanted?GetChatState():nullptr) {
-        for (std::size_t i = 0; i < count; ++i) if(notices[i].rule)ShowNotice(chat, notices[i]);
-    }
+    for (std::size_t i = 0; i < count; ++i) if(notices[i].rule)ShowNotice(nullptr, notices[i]);
     // At most three distinct cues per flush; rule order is audio priority.
     std::array<const AlertRule*,3> sounds{};
     for(std::size_t i=0;i<count;++i)if(const auto* rule=notices[i].soundRule) {
@@ -884,7 +855,7 @@ void DrawBorder(GroundLabelRect label, const NamedColor& color) noexcept {
 }
 
 void PaintBorderForLabel(std::uintptr_t callerRva, const void* rect, const void* text,
-    const void* background) noexcept {
+    const void* background, const LabelStyle* cachedStyle = nullptr) noexcept {
     const auto session = Session.load();
     if (!Active.load() || !session || (callerRva != Native::KeyboardLabelPaintReturn
         && callerRva != Native::ControllerLabelPaintReturn)) return;
@@ -893,7 +864,8 @@ void PaintBorderForLabel(std::uintptr_t callerRva, const void* rect, const void*
     GroundLabelRect record{};
     std::memcpy(&record, label, sizeof(record));
     if (record.id == D2RL::Lifecycle::InvalidUnitId) return;
-    if (const auto* color = StyleForLabel(record.id, session).border) DrawBorder(record, *color);
+    if (const auto* color = cachedStyle ? cachedStyle->border : StyleForLabel(record.id, session).border)
+        DrawBorder(record, *color);
 }
 
 #include "label_appearance.hpp"
@@ -917,7 +889,7 @@ void PaintStyledLabelAt(std::uintptr_t caller,const void* rect,const void* text,
         fill=fillColor.data();
     }
     reinterpret_cast<PaintLabelFn>(OriginalLabelPaint)(rect,text,fill);
-    PaintBorderForLabel(caller,rect,text,background);
+    PaintBorderForLabel(caller,rect,text,background,&style);
 }
 void __fastcall PaintGroundLabel(const void* rect, const void* text, const void* background) noexcept {
     SettingsReadGuard settingsGuard;
@@ -1326,7 +1298,7 @@ void ApplyFilter(Config replacement) {
 }
 
 bool CoreMatches(const Native::Witness& check) noexcept {
-    std::array<std::uint8_t, sizeof(Native::CorePushChatEntryBytes)> actual{};
+    std::array<std::uint8_t, 512> actual{};
     return check.bytes.size() <= actual.size()
         && ReadBytes(CoreBase + check.rva, actual.data(), check.bytes.size())
         && std::equal(check.bytes.begin(), check.bytes.end(), actual.begin());
@@ -1348,23 +1320,9 @@ bool CheckNativeContract() noexcept {
     const auto core = GetModuleHandleW(L"D2RCore.dll");
     CoreBase = reinterpret_cast<std::uintptr_t>(core);
     if (!core) {
-        Context->LogError("Custom Loot Filter requires D2RCore's local chat function.");
+        Context->LogError("Custom Loot Filter requires D2RCore's validated stat exports.");
         return false;
     }
-    for (const auto& check : Native::CoreChecks) {
-        if (!CoreMatches(check)) {
-            D2RL::LogErrorF(Context, "Custom Loot Filter cannot verify %s at D2RCore RVA 0x%llX.",
-                check.description, static_cast<unsigned long long>(check.rva));
-            return false;
-        }
-    }
-    PushChatEntry = reinterpret_cast<PushChatEntryFn>(GetProcAddress(core, "PushChatEntry"));
-    if (reinterpret_cast<std::uintptr_t>(PushChatEntry) != CoreBase + Native::CorePushChatEntry.rva
-        || !ChatTargetsMatch()) {
-        Context->LogError("Custom Loot Filter cannot verify D2RCore's local chat targets.");
-        return false;
-    }
-    GetChatState = reinterpret_cast<GetChatStateFn>(Context->exeBase + Native::GetChatState.rva);
     GetItemCode = reinterpret_cast<GetCodeFn>(Context->exeBase + Native::GetItemCode.rva);
     EtherealFlagsVerified = false;
     RunewordFlagsVerified = false;
@@ -1596,6 +1554,11 @@ D2RL_PLUGIN_EXPORT bool __cdecl D2RLoaderLoadPlugin(const D2RL::PluginContext* c
             || !D2RL::HasLocalizationServiceField(Localization, D2RL::LocalizationServiceRequiredSize)
             || !Localization->getStringByKey) {
             Localization = nullptr;
+        }
+        if(context->QueryService(&LocalChat)!=D2RL::ServiceQueryResult::Success
+            || !D2RL::HasChatCommandServiceField(LocalChat,D2RL::ChatCommandServicePostLocalLineFieldEnd)
+            || !LocalChat->postLocalLine) {
+            context->LogError("Custom Loot Filter requires the local chat posting service.");return false;
         }
         if (!CheckNativeContract()) return false;
 

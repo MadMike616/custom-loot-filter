@@ -15,16 +15,12 @@ std::string ActiveFilterMessage(std::string name) {
     const std::string marker="\xEE\x81\xBE";
     message.replace(at,8,marker+"D"+name+marker+"0");return marker+"0"+message;
 }
-void WriteFilterActivationChat(void* chat,const std::string& line) {
-    const ChatText text{line.c_str(),line.size(),InlineStringStorage|line.size()};
-    ChatCategory category;ChatOptional optional[4]{};
-    PushChatEntry(chat,&text,DefaultTextColor-'0',false,&category,&optional[0],&optional[1],&optional[2],&optional[3],false);
-}
+void WriteFilterActivationChat(void*,const std::string& line) { PostLocalChatLine(line); }
 void AnnounceActiveFilter(const std::string& name) {
-    if(!GetChatState || !PushChatEntry || !ChatTargetsMatch())throw std::runtime_error("Custom Loot Filter cannot announce its active filter: local chat routes are unavailable");
-    auto* chat=GetChatState();if(!chat)throw std::runtime_error("Custom Loot Filter cannot announce its active filter: chat is unavailable");
-    WriteFilterActivationChat(chat,ActiveFilterMessage(name));
+    if(!ChatTargetsMatch())throw std::runtime_error("Custom Loot Filter cannot announce its active filter: local chat is unavailable");
+    PostLocalChatLine(ActiveFilterMessage(name));
 }
+
 bool ActivateAdjacentFilter(bool next) {
     const auto name=AdjacentFilter(FilterStore.List(),FilterStore.active,next);if(!name)return false;
     auto source=Editor::ReadFile(FilterStore.folder/Editor::Utf8Path(*name));
@@ -41,7 +37,7 @@ void FilterCycleFailure(const std::string& name,std::string reason) noexcept {
         if(reason.size()>300) {std::size_t end=300;while(end && (static_cast<unsigned char>(reason[end])&0xc0)==0x80)--end;reason.resize(end);}
         auto message=EditorText("CLFSwitchFailed");const auto at=message.find("{filter}");
         if(at!=message.npos){auto display=DisplayFilterName(name);PrepareNoticeName(display.data(),display.size());display.resize(std::strlen(display.c_str()));message.replace(at,8,display);}
-        if(GetChatState && PushChatEntry && ChatTargetsMatch())if(auto* chat=GetChatState())WriteFilterActivationChat(chat,std::string("\xEE\x81\xBE")+"0"+message+" "+reason);
+        if(ChatTargetsMatch())WriteFilterActivationChat(nullptr,std::string("\xEE\x81\xBE")+"0"+message+" "+reason);
     }catch(...) {}
 }
 void __cdecl CycleFilterOnUi(const D2RL::PluginContext*,void* data) noexcept {
