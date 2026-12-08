@@ -154,7 +154,7 @@ Review the prepared copy, back up the existing target under `mods/<mod name>/bac
 Use the Visual Studio x64 Developer Command Prompt, CMake 3.29 or newer and official PluginSDK **0.5.0** headers. The plugin uses C++20. Keep generated headers and compiler output outside this source tree.
 
 ```text
-cmake -S . -B ../build-custom-loot-filter -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DD2RL_SDK_ROOT="<PluginSDK/SDK-0.4.0>"
+cmake -S . -B ../build-custom-loot-filter -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DD2RL_SDK_ROOT="<PluginSDK/SDK-0.5.0>"
 cmake --build ../build-custom-loot-filter --clean-first
 ```
 
